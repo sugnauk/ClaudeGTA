@@ -1,0 +1,94 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="The Big Smoke"
+config/description="A voxel open-world crime sandbox set in a fictionalised London."
+config/version="0.1.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.05, 0.06, 0.08, 1)
+boot_splash/show_image=false
+
+[audio]
+
+general/text_to_speech=true
+driver/mix_rate=44100
+
+[autoload]
+
+Game="*res://scripts/autoload/game.gd"
+TimeManager="*res://scripts/autoload/time_manager.gd"
+WeatherManager="*res://scripts/autoload/weather_manager.gd"
+EconomyManager="*res://scripts/autoload/economy_manager.gd"
+InventoryManager="*res://scripts/autoload/inventory_manager.gd"
+SkillManager="*res://scripts/autoload/skill_manager.gd"
+StatsManager="*res://scripts/autoload/stats_manager.gd"
+ReputationManager="*res://scripts/autoload/reputation_manager.gd"
+GangManager="*res://scripts/autoload/gang_manager.gd"
+CrimeManager="*res://scripts/autoload/crime_manager.gd"
+WantedManager="*res://scripts/autoload/wanted_manager.gd"
+PoliceManager="*res://scripts/autoload/police_manager.gd"
+PrisonManager="*res://scripts/autoload/prison_manager.gd"
+VehicleManager="*res://scripts/autoload/vehicle_manager.gd"
+VehicleOwnershipManager="*res://scripts/autoload/vehicle_ownership_manager.gd"
+VehicleMarketManager="*res://scripts/autoload/vehicle_market_manager.gd"
+TrafficManager="*res://scripts/autoload/traffic_manager.gd"
+PedestrianManager="*res://scripts/autoload/pedestrian_manager.gd"
+WorldStreamingManager="*res://scripts/autoload/world_streaming_manager.gd"
+InteractionManager="*res://scripts/autoload/interaction_manager.gd"
+MissionManager="*res://scripts/autoload/mission_manager.gd"
+PropertyManager="*res://scripts/autoload/property_manager.gd"
+BusinessManager="*res://scripts/autoload/business_manager.gd"
+RacingManager="*res://scripts/autoload/racing_manager.gd"
+JobManager="*res://scripts/autoload/job_manager.gd"
+DynamicEventManager="*res://scripts/autoload/dynamic_event_manager.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+UIManager="*res://scripts/autoload/ui_manager.gd"
+DevTools="*res://scripts/autoload/dev_tools.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_ticks_per_second=60
+common/max_physics_steps_per_frame=4
+jolt_physics_3d/simulation/max_bodies=6000
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+anti_aliasing/quality/msaa_3d=1
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+limits/opengl/max_lights_per_object=8
+environment/defaults/default_clear_color=Color(0.45, 0.52, 0.6, 1)
+shader_compiler/shader_cache/enabled=true
+
+[shader_globals]
+
+night_factor={
+"type": "float",
+"value": 0.0
+}
+wetness={
+"type": "float",
+"value": 0.0
+}

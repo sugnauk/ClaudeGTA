@@ -1,0 +1,6 @@
+.godot/
+build/
+*.import
+!audio/*.import
+export_credentials.cfg
+*.tmp
