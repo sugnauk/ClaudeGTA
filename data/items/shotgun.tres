@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_35xtt"]
+
+[resource]
+script = ExtResource("1_35xtt")
+id = "shotgun"
+display_name = "Sawn-off Shotgun"
+kind = "weapon"
+price = 6000
+illegal = true
+stack = 1
+weapon_kind = "shotgun"
+damage = 16.0
+fire_rate = 1.2
+mag_size = 2
+ammo_id = "ammo_shells"
+recoil = 0.14
+spread = 0.08
+range_m = 20.0
+shops = PackedStringArray("gunsmith")

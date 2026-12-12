@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_p8xi8"]
+
+[resource]
+script = ExtResource("1_p8xi8")
+id = "docklands_collective"
+display_name = "Docklands Collective"
+leader = "Maggie Kerrigan"
+contact_site = "gang_docklands"
+color = Color(0.16470589, 0.47843137, 0.6901961, 1)
+territory = PackedStringArray("docklands", "canary")
+specialities = PackedStringArray("cargo", "contraband", "warehouses")
+rivals = PackedStringArray("consortium")
+vehicles = PackedStringArray("transporter", "sprinto", "haulier")
+outfit_top = 6
+outfit_color = 10
+mission_templates = PackedStringArray("transport", "retrieve", "protect", "deliver", "investigate")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "Old dockers' families who still control what comes up the river."

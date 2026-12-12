@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_nw3fm"]
+
+[resource]
+script = ExtResource("1_nw3fm")
+id = "elise"
+display_name = "Elyse"
+make = "Lotos"
+category = "sports"
+body = "sports"
+price = 45000
+mass = 900.0
+power = 9800.0
+top_speed = 68.0
+grip = 1.3
+brake = 1.25
+steer_angle = 0.66
+drift = 0.36
+drive = "RWD"
+length = 3.8
+width = 1.72
+height = 1.15
+wheel_radius = 0.31
+seats = 2
+rarity = 0.5
+gears = 6
+engine_pitch = 1.25
+fuel_capacity = 50.0
+boot_slots = 2
+colors = PackedColorArray(0.81960785, 0.05882353, 0.05882353, 1, 0.9490196, 0.7607843, 0, 1, 0.05882353, 0.05882353, 0.05882353, 1, 0.9607843, 0.9607843, 0.9607843, 1, 0.078431375, 0.27450982, 0.78431374, 1, 0.18039216, 0.54509807, 0.34117648, 1, 1, 0.41568628, 0, 1, 0.47843137, 0.49803922, 0.52156866, 1)
+dealer = "dealer_west"
+spawn_weight = 0.3
+districts = PackedStringArray()
+description = "Lotos Elyse — sports, 152 mph top speed."

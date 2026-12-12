@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_qnfkp"]
+
+[resource]
+script = ExtResource("1_qnfkp")
+id = "panigal"
+display_name = "Panigal"
+make = "Ducato"
+category = "motorcycle"
+body = "motorbike"
+price = 28000
+mass = 280.0
+power = 5200.0
+top_speed = 82.0
+grip = 1.3
+brake = 1.25
+steer_angle = 0.5
+drift = 0.45
+drive = "RWD"
+length = 2.1
+width = 0.75
+height = 1.1
+wheel_radius = 0.32
+seats = 2
+rarity = 0.6
+gears = 6
+engine_pitch = 1.5
+fuel_capacity = 12.0
+boot_slots = 2
+colors = PackedColorArray(0.81960785, 0, 0, 1, 0.06666667, 0.06666667, 0.06666667, 1)
+dealer = "dealer_docks"
+spawn_weight = 0.2
+districts = PackedStringArray()
+description = "Ducato Panigal — motorcycle, 183 mph top speed."

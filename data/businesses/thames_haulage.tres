@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_d4w5o"]
+
+[resource]
+script = ExtResource("1_d4w5o")
+id = "thames_haulage"
+display_name = "Thames Haulage"
+category = "haulage"
+site = "haulage_yard"
+price = 1200000
+base_revenue = 900
+base_costs = 300
+max_employees = 8
+employee_wage = 24
+stock_cost = 0.0
+stock_per_hour = 0.0
+upgrades = PackedStringArray("Extra Bay", "Cold Storage", "Route Planner")
+uses_vehicles = true

@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_tsqrr"]
+
+[resource]
+script = ExtResource("1_tsqrr")
+id = "sprinto"
+display_name = "Sprinto"
+make = "Mercer"
+category = "van"
+body = "van"
+price = 15000
+mass = 2200.0
+power = 9500.0
+top_speed = 44.0
+grip = 0.95
+steer_angle = 0.52
+drift = 0.5
+drive = "RWD"
+length = 5.9
+width = 2.0
+height = 2.4
+wheel_radius = 0.37
+seats = 3
+rarity = 0.1
+gears = 6
+engine_pitch = 0.75
+fuel_capacity = 50.0
+boot_slots = 12
+colors = PackedColorArray(0.9490196, 0.9490196, 0.9490196, 1, 0.22745098, 0.24705882, 0.26666668, 1, 1, 0.8, 0, 1)
+dealer = "dealer_docks"
+spawn_weight = 1.2
+districts = PackedStringArray()
+description = "Mercer Sprinto — van, 98 mph top speed."

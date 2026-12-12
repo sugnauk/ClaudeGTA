@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_27i4i"]
+
+[resource]
+script = ExtResource("1_27i4i")
+id = "crown_anchor"
+display_name = "The Crown & Anchor"
+category = "pub"
+site = "pub_south"
+price = 420000
+base_revenue = 420
+base_costs = 140
+max_employees = 6
+employee_wage = 15
+stock_cost = 2.5
+stock_per_hour = 8.0
+upgrades = PackedStringArray("Beer Garden", "Sky Sports", "Quiz Night")

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_7mopc"]
+
+[resource]
+script = ExtResource("1_7mopc")
+id = "caprio"
+display_name = "Caprio"
+make = "Fjord"
+category = "classic"
+body = "classic_coupe"
+price = 15000
+mass = 1150.0
+power = 6800.0
+top_speed = 52.0
+grip = 0.95
+brake = 0.85
+drift = 0.35
+drive = "RWD"
+length = 4.3
+width = 1.7
+height = 1.32
+rarity = 0.5
+gears = 4
+engine_pitch = 0.85
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.84705883, 0.6431373, 0, 1, 0.22745098, 0.43137255, 0.22745098, 1, 0.5411765, 0.0627451, 0.0627451, 1, 0.101960786, 0.101960786, 0.101960786, 1)
+dealer = "dealer_south"
+spawn_weight = 0.3
+districts = PackedStringArray("south", "east", "north", "docklands")
+description = "Fjord Caprio — classic, 116 mph top speed."

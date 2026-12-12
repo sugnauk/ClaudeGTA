@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_iiany"]
+
+[resource]
+script = ExtResource("1_iiany")
+id = "riverside_plaza"
+display_name = "One Riverside Plaza"
+kind = "commercial"
+site = "commercial_tower"
+price = 5000000
+garage_slots = 4
+stash_slots = 40
+rent_income = 1400
+planning = true
+description = "A whole commercial tower on the Isle. Tenants pay you."

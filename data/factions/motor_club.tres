@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_w6221"]
+
+[resource]
+script = ExtResource("1_w6221")
+id = "motor_club"
+display_name = "Underground Motor Club"
+leader = "Kenji 'Clutch' Mori"
+contact_site = "gang_motorclub"
+color = Color(0.78431374, 0.11764706, 0.11764706, 1)
+territory = PackedStringArray("east", "north")
+specialities = PackedStringArray("vehicle acquisition", "street racing", "rare vehicles")
+rivals = PackedStringArray()
+vehicles = PackedStringArray("golfer_gti", "nine_eleven", "street_twin")
+outfit_top = 4
+outfit_color = 3
+mission_templates = PackedStringArray("steal_vehicle", "race", "pursue", "transport")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "Petrolheads under the railway arches who can get you anything with wheels."

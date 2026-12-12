@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_1fuka"]
+
+[resource]
+script = ExtResource("1_1fuka")
+id = "db_vantage"
+display_name = "DB Vantage"
+make = "Aston Marten"
+category = "sports"
+body = "sports"
+price = 180000
+mass = 1550.0
+power = 16500.0
+top_speed = 84.0
+grip = 1.28
+brake = 1.3
+drift = 0.34
+drive = "RWD"
+length = 4.6
+width = 1.94
+height = 1.27
+wheel_radius = 0.35
+seats = 2
+rarity = 0.75
+gears = 8
+engine_pitch = 0.9
+fuel_capacity = 50.0
+boot_slots = 2
+colors = PackedColorArray(0.11372549, 0.3019608, 0.22745098, 1, 0.37254903, 0.41568628, 0.44705883, 1, 0.0627451, 0.0627451, 0.0627451, 1, 0.9098039, 0.9098039, 0.9098039, 1)
+dealer = "dealer_west"
+spawn_weight = 0.12
+districts = PackedStringArray("west", "canary", "central")
+description = "Aston Marten DB Vantage — sports, 187 mph top speed."

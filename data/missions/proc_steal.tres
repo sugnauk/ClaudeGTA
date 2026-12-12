@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_etfxn"]
+
+[resource]
+script = ExtResource("1_etfxn")
+id = "proc_steal"
+display_name = "Vehicle Acquisition"
+kind = "steal_vehicle"
+faction = "motor_club"
+difficulty = 2
+base_reward = 1200
+rep_reward = 12
+police_chance = 0.3
+required_items = PackedStringArray()
+briefing = "Client wants a specific motor. Find one, bring it in clean."

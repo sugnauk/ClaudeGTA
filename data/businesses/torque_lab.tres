@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_t71wr"]
+
+[resource]
+script = ExtResource("1_t71wr")
+id = "torque_lab"
+display_name = "Torque Lab Garage"
+category = "garage"
+site = "torque_lab"
+price = 350000
+base_revenue = 380
+max_employees = 5
+employee_wage = 22
+stock_cost = 4.0
+stock_per_hour = 4.0
+upgrades = PackedStringArray("Dyno Bay", "Paint Booth", "Second Lift")
+uses_vehicles = true

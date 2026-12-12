@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_twtdk"]
+
+[resource]
+script = ExtResource("1_twtdk")
+id = "super_series"
+display_name = "Supercar Series"
+kind = "championship"
+vehicle_class = "supercar"
+entry_fee = 5000
+prize = 60000
+opponents = 4
+checkpoints = PackedVector3Array()
+use_circuit = true
+championship_races = PackedStringArray("circuit_gp", "embankment_p2p", "drag_strip")
+description = "Three rounds for the fastest cars in London."

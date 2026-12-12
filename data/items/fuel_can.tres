@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_46gsq"]
+
+[resource]
+script = ExtResource("1_46gsq")
+id = "fuel_can"
+display_name = "Jerry Can (10L)"
+kind = "tool"
+price = 30
+shops = PackedStringArray("hardware", "corner_shop")

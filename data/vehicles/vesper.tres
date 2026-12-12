@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_xe47s"]
+
+[resource]
+script = ExtResource("1_xe47s")
+id = "vesper"
+display_name = "Vesper"
+make = "Piaggo"
+category = "motorcycle"
+body = "scooter"
+price = 1200
+mass = 210.0
+power = 1500.0
+top_speed = 27.0
+grip = 1.1
+brake = 0.9
+drift = 0.5
+drive = "RWD"
+length = 1.8
+width = 0.7
+height = 1.1
+wheel_radius = 0.26
+seats = 2
+rarity = 0.05
+gears = 1
+engine_pitch = 1.8
+fuel_capacity = 12.0
+boot_slots = 2
+colors = PackedColorArray(0.78431374, 0.78431374, 0.78431374, 1, 0.101960786, 0.101960786, 0.101960786, 1, 0.9490196, 0.9490196, 0.9490196, 1, 0.5411765, 0.0627451, 0.0627451, 1, 0.12156863, 0.22745098, 0.47058824, 1, 0.22745098, 0.24705882, 0.26666668, 1, 0.35686275, 0.42745098, 0.22745098, 1, 0.70980394, 0.63529414, 0.47843137, 1, 0.8156863, 0.41568628, 0.07058824, 1, 0.17254902, 0.43137255, 0.5411765, 1)
+dealer = "dealer_docks"
+spawn_weight = 1.2
+districts = PackedStringArray("south", "east", "north", "docklands")
+description = "Piaggo Vesper — motorcycle, 60 mph top speed."

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_p3vgb"]
+
+[resource]
+script = ExtResource("1_p3vgb")
+id = "wharf_penthouse"
+display_name = "Wharf Penthouse"
+kind = "penthouse"
+site = "penthouse"
+price = 2200000
+garage_slots = 4
+stash_slots = 40
+planning = true
+description = "Floor-to-ceiling glass above the Docklands."

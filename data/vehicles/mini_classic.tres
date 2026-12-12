@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_5dcbd"]
+
+[resource]
+script = ExtResource("1_5dcbd")
+id = "mini_classic"
+display_name = "Classic 1275"
+make = "Mini"
+category = "classic"
+body = "classic_mini"
+price = 12000
+mass = 700.0
+power = 4200.0
+top_speed = 40.0
+grip = 1.15
+brake = 0.9
+steer_angle = 0.7
+length = 3.05
+width = 1.41
+height = 1.35
+wheel_radius = 0.26
+rarity = 0.45
+gears = 4
+engine_pitch = 1.4
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.65882355, 0.050980393, 0.050980393, 1, 0.11764706, 0.3019608, 0.16862746, 1, 0.9098039, 0.8784314, 0.78431374, 1, 0.101960786, 0.16470589, 0.41568628, 1)
+dealer = "dealer_south"
+spawn_weight = 0.4
+districts = PackedStringArray("south", "east", "north", "docklands")
+description = "Mini Classic 1275 — classic, 89 mph top speed."

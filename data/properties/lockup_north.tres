@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_nk5vs"]
+
+[resource]
+script = ExtResource("1_nk5vs")
+id = "lockup_north"
+display_name = "Lock-up, Kentish Town"
+kind = "garage"
+site = "lockup_north"
+price = 15000
+garage_slots = 2
+description = "Two-car garage off a quiet mews."

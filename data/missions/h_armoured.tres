@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_3jekx"]
+
+[resource]
+script = ExtResource("1_3jekx")
+id = "h_armoured"
+display_name = "Cash in Transit"
+kind = "heist"
+faction = "independents"
+min_rep = 30
+difficulty = 4
+base_reward = 35000
+rep_reward = 30
+police_chance = 0.9
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "An armoured van does its rounds through Central. Ram it until it stops, grab the cash bags."
+success_text = "Ray's buying the next round."
+repeatable = false

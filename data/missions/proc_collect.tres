@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_tk1u3"]
+
+[resource]
+script = ExtResource("1_tk1u3")
+id = "proc_collect"
+display_name = "Collection"
+kind = "collect"
+base_reward = 700
+rep_reward = 8
+time_limit = 300.0
+complication_chance = 0.3
+required_items = PackedStringArray()
+briefing = "Pick up a package and bring it back to me."

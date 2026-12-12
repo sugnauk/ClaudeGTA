@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_t1j55"]
+
+[resource]
+script = ExtResource("1_t1j55")
+id = "islington_house"
+display_name = "Townhouse, Islington"
+kind = "house"
+site = "house_north"
+price = 320000
+garage_slots = 1
+stash_slots = 24
+rent_income = 120
+planning = true
+description = "Four floors. Rent the top flat out."

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_mdttv"]
+
+[resource]
+script = ExtResource("1_mdttv")
+id = "cab_company"
+display_name = "Southside Minicabs"
+category = "taxi_company"
+site = "taxi_rank"
+price = 650000
+base_revenue = 520
+base_costs = 160
+max_employees = 8
+employee_wage = 18
+stock_cost = 0.0
+stock_per_hour = 0.0
+upgrades = PackedStringArray("Dispatch System", "Airport Contract", "Livery")
+uses_vehicles = true

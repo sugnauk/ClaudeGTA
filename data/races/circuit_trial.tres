@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_mn8k0"]
+
+[resource]
+script = ExtResource("1_mn8k0")
+id = "circuit_trial"
+display_name = "Circuit Time Trial"
+kind = "time_trial"
+entry_fee = 100
+opponents = 0
+checkpoints = PackedVector3Array()
+use_circuit = true
+time_target = 52.0
+championship_races = PackedStringArray()
+description = "Beat the target lap time."

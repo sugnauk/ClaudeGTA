@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_g6awu"]
+
+[resource]
+script = ExtResource("1_g6awu")
+id = "pistol"
+display_name = "Baretta 9mm"
+kind = "weapon"
+price = 2500
+illegal = true
+stack = 1
+weapon_kind = "pistol"
+damage = 34.0
+fire_rate = 3.5
+mag_size = 12
+ammo_id = "ammo_9mm"
+recoil = 0.05
+spread = 0.012
+range_m = 60.0
+shops = PackedStringArray("gunsmith")

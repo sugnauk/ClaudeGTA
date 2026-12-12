@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_m3ih4"]
+
+[resource]
+script = ExtResource("1_m3ih4")
+id = "bella_napoli"
+display_name = "Bella Napoli Restaurant"
+category = "restaurant"
+site = "restaurant"
+price = 280000
+base_revenue = 300
+base_costs = 90
+max_employees = 6
+employee_wage = 16
+stock_cost = 3.0
+stock_per_hour = 6.0
+upgrades = PackedStringArray("Wood-fired Oven", "Terrace", "Delivery Riders")
+uses_vehicles = true

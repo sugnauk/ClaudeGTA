@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_ngc6c"]
+
+[resource]
+script = ExtResource("1_ngc6c")
+id = "holloway_flat"
+display_name = "Top-floor Flat, Holloway"
+site = "flat_north"
+stash_slots = 12
+description = "One-bed flat above a kebab shop in North London."

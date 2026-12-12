@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_n4yw8"]
+
+[resource]
+script = ExtResource("1_n4yw8")
+id = "cash_bag"
+display_name = "Bag of Cash"
+kind = "valuable"
+price = 0
+illegal = true
+stack = 20
+shops = PackedStringArray()

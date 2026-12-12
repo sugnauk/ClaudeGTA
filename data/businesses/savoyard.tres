@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_wydce"]
+
+[resource]
+script = ExtResource("1_wydce")
+id = "savoyard"
+display_name = "The Savoyard Hotel"
+category = "hotel"
+site = "hotel"
+price = 4500000
+base_revenue = 2600
+base_costs = 900
+max_employees = 12
+employee_wage = 22
+stock_cost = 5.0
+stock_per_hour = 8.0
+upgrades = PackedStringArray("Spa", "Rooftop Bar", "Concierge")

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_wltpe"]
+
+[resource]
+script = ExtResource("1_wltpe")
+id = "holland_mansion"
+display_name = "Holland Park Mansion"
+kind = "mansion"
+site = "mansion"
+price = 6500000
+garage_slots = 6
+stash_slots = 60
+planning = true
+description = "Gated, staffed, and absolutely not paid for legitimately."

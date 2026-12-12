@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_xl45n"]
+
+[resource]
+script = ExtResource("1_xl45n")
+id = "lockpick"
+display_name = "Slim Jim Kit"
+kind = "tool"
+price = 150
+shops = PackedStringArray("hardware")
+description = "Speeds up getting into locked vehicles."

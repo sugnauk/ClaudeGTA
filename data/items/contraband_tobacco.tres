@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_84vt2"]
+
+[resource]
+script = ExtResource("1_84vt2")
+id = "contraband_tobacco"
+display_name = "Prison Tobacco"
+kind = "contraband"
+price = 0
+illegal = true
+shops = PackedStringArray()

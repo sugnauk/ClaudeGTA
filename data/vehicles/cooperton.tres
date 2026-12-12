@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_1lpls"]
+
+[resource]
+script = ExtResource("1_1lpls")
+id = "cooperton"
+display_name = "Cooperton"
+make = "Mini"
+price = 9000
+mass = 1180.0
+power = 7200.0
+top_speed = 55.0
+grip = 1.1
+brake = 1.05
+steer_angle = 0.65
+drift = 0.42
+length = 3.8
+width = 1.73
+height = 1.42
+wheel_radius = 0.32
+gears = 6
+engine_pitch = 1.2
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.81960785, 0.05882353, 0.05882353, 1, 0.9490196, 0.7607843, 0, 1, 0.05882353, 0.05882353, 0.05882353, 1, 0.9607843, 0.9607843, 0.9607843, 1, 0.078431375, 0.27450982, 0.78431374, 1, 0.18039216, 0.54509807, 0.34117648, 1, 1, 0.41568628, 0, 1, 0.47843137, 0.49803922, 0.52156866, 1)
+dealer = "dealer_south"
+spawn_weight = 1.2
+districts = PackedStringArray()
+description = "Mini Cooperton — hatchback, 123 mph top speed."

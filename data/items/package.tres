@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_0s6hw"]
+
+[resource]
+script = ExtResource("1_0s6hw")
+id = "package"
+display_name = "Sealed Package"
+kind = "contraband"
+price = 0
+illegal = true
+stack = 20
+shops = PackedStringArray()
+description = "Don't ask what's inside."

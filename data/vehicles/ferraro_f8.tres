@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_o4qtq"]
+
+[resource]
+script = ExtResource("1_o4qtq")
+id = "ferraro_f8"
+display_name = "F8"
+make = "Ferraro"
+category = "supercar"
+body = "super"
+price = 800000
+mass = 1440.0
+power = 21000.0
+top_speed = 94.0
+grip = 1.42
+brake = 1.4
+drift = 0.33
+drive = "RWD"
+length = 4.6
+width = 1.98
+height = 1.2
+wheel_radius = 0.35
+seats = 2
+rarity = 0.9
+gears = 7
+engine_pitch = 1.35
+fuel_capacity = 50.0
+boot_slots = 2
+colors = PackedColorArray(0.81960785, 0, 0, 1, 1, 0.83137256, 0, 1, 0.06666667, 0.06666667, 0.06666667, 1)
+dealer = "dealer_west"
+spawn_weight = 0.04
+districts = PackedStringArray("west", "canary", "central")
+description = "Ferraro F8 — supercar, 210 mph top speed."

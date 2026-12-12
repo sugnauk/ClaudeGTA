@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_htvsn"]
+
+[resource]
+script = ExtResource("1_htvsn")
+id = "police_arv"
+display_name = "Police ARV"
+make = "Landrover"
+category = "police"
+body = "suv"
+price = 0
+mass = 2200.0
+power = 15000.0
+top_speed = 64.0
+grip = 1.1
+brake = 1.2
+steer_angle = 0.56
+drive = "AWD"
+length = 4.9
+width = 2.0
+height = 1.8
+wheel_radius = 0.39
+seats = 5
+rarity = 0.0
+gears = 8
+engine_pitch = 0.85
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.9607843, 0.9607843, 0.9607843, 1)
+spawn_weight = 0.0
+districts = PackedStringArray()
+siren = true
+description = "Landrover Police ARV — police, 143 mph top speed."

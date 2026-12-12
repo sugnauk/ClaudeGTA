@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_v7tup"]
+
+[resource]
+script = ExtResource("1_v7tup")
+id = "corsette"
+display_name = "Corsette"
+make = "Vauxford"
+price = 2500
+mass = 1100.0
+power = 5200.0
+top_speed = 46.0
+steer_angle = 0.62
+drift = 0.45
+length = 3.9
+width = 1.74
+wheel_radius = 0.31
+rarity = 0.05
+engine_pitch = 1.15
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.78431374, 0.78431374, 0.78431374, 1, 0.101960786, 0.101960786, 0.101960786, 1, 0.9490196, 0.9490196, 0.9490196, 1, 0.5411765, 0.0627451, 0.0627451, 1, 0.12156863, 0.22745098, 0.47058824, 1, 0.22745098, 0.24705882, 0.26666668, 1, 0.35686275, 0.42745098, 0.22745098, 1, 0.70980394, 0.63529414, 0.47843137, 1, 0.8156863, 0.41568628, 0.07058824, 1, 0.17254902, 0.43137255, 0.5411765, 1)
+dealer = "dealer_south"
+spawn_weight = 3.0
+districts = PackedStringArray("south", "east", "north", "docklands")
+description = "Vauxford Corsette — hatchback, 102 mph top speed."

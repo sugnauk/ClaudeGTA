@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_ur1xh"]
+
+[resource]
+script = ExtResource("1_ur1xh")
+id = "warehouse_east"
+display_name = "Unit 7, Hackney Wick"
+kind = "warehouse"
+site = "warehouse_east"
+price = 420000
+garage_slots = 6
+stash_slots = 80
+planning = true
+description = "Warehouse with heist planning space and room for six vehicles."

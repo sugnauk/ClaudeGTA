@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_8kao7"]
+
+[resource]
+script = ExtResource("1_8kao7")
+id = "bat"
+display_name = "Cricket Bat"
+kind = "weapon"
+price = 60
+stack = 1
+weapon_kind = "bat"
+damage = 28.0
+fire_rate = 1.4
+range_m = 1.8
+shops = PackedStringArray("hardware")

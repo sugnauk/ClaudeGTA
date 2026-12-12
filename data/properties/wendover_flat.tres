@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_efu18"]
+
+[resource]
+script = ExtResource("1_efu18")
+id = "wendover_flat"
+display_name = "Flat 3, Wendover House"
+site = "player_flat"
+price = 0
+description = "Your council flat on the Wendover Estate. Home, such as it is."

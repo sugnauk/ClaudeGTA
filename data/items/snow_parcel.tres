@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_ku8hb"]
+
+[resource]
+script = ExtResource("1_ku8hb")
+id = "snow_parcel"
+display_name = "Parcel of 'Snowflake'"
+kind = "contraband"
+price = 0
+illegal = true
+stack = 20
+shops = PackedStringArray()
+description = "Fictional contraband for gang contracts."

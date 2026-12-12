@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_4gnwn"]
+
+[resource]
+script = ExtResource("1_4gnwn")
+id = "etype"
+display_name = "E-Type"
+make = "Jagwire"
+category = "classic"
+body = "classic_coupe"
+price = 250000
+mass = 1250.0
+power = 9800.0
+top_speed = 65.0
+brake = 0.85
+steer_angle = 0.58
+drift = 0.35
+drive = "RWD"
+length = 4.45
+width = 1.66
+height = 1.22
+wheel_radius = 0.34
+seats = 2
+rarity = 0.95
+gears = 4
+engine_pitch = 0.8
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.043137256, 0.23921569, 0.16470589, 1, 0.47843137, 0.039215688, 0.039215688, 1, 0.8509804, 0.83137256, 0.77254903, 1)
+dealer = "dealer_west"
+spawn_weight = 0.03
+districts = PackedStringArray("west", "canary", "central")
+description = "Jagwire E-Type — classic, 145 mph top speed."

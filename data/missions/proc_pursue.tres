@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_xdtj7"]
+
+[resource]
+script = ExtResource("1_xdtj7")
+id = "proc_pursue"
+display_name = "Chase Down"
+kind = "pursue"
+faction = "motor_club"
+min_rep = 10
+difficulty = 3
+base_reward = 2000
+rep_reward = 16
+time_limit = 180.0
+police_chance = 0.4
+required_items = PackedStringArray()
+briefing = "Someone's legging it in our motor. Ram them till they stop."

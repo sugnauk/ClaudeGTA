@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_lk1j3"]
+
+[resource]
+script = ExtResource("1_lk1j3")
+id = "borough_syndicate"
+display_name = "The Borough Syndicate"
+leader = "Dele 'Big D' Adeyemi"
+contact_site = "gang_borough"
+color = Color(0.83137256, 0.627451, 0.09019608, 1)
+territory = PackedStringArray("south")
+specialities = PackedStringArray("street contracts", "drug drop-offs", "vehicle theft", "local disputes")
+rivals = PackedStringArray("night_network")
+vehicles = PackedStringArray("golfer_gti", "bavaria3", "qashquay")
+outfit_top = 4
+outfit_color = 6
+mission_templates = PackedStringArray("deliver", "collect", "steal_vehicle", "combat", "rob", "protect")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "South London's street-level outfit, run out of a boxing gym on the estates."

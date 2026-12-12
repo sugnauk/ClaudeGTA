@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_pk2e2"]
+
+[resource]
+script = ExtResource("1_pk2e2")
+id = "locali_walworth"
+display_name = "Locali Express, Walworth"
+site = "shop_south"
+base_revenue = 160
+base_costs = 40
+max_employees = 3
+employee_wage = 12
+stock_cost = 1.5
+stock_per_hour = 6.0
+upgrades = PackedStringArray("CCTV", "Off-licence", "Lottery Terminal")

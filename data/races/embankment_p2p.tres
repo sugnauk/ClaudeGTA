@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_hqh0g"]
+
+[resource]
+script = ExtResource("1_hqh0g")
+id = "embankment_p2p"
+display_name = "Embankment Dash"
+kind = "point_to_point"
+legal = false
+entry_fee = 500
+prize = 4000
+checkpoints = PackedVector3Array(-560, 0, -118, -420, 0, -92, -300, 0, -44, -180, 0, -20, -60, 0, -38, 60, 0, -68, 180, 0, -78, 300, 0, -70)
+championship_races = PackedStringArray()
+description = "Midnight run along the north bank."

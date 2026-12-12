@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_0wjva"]
+
+[resource]
+script = ExtResource("1_0wjva")
+id = "kensington_apt"
+display_name = "Kensington Apartment"
+kind = "apartment"
+site = "lux_apartment"
+price = 500000
+garage_slots = 2
+stash_slots = 30
+planning = true
+description = "Porter, gym and a view of the Gardens."

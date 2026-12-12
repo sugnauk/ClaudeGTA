@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_8e551"]
+
+[resource]
+script = ExtResource("1_8e551")
+id = "haulier"
+display_name = "Haulier"
+make = "Scanio"
+category = "lorry"
+body = "lorry"
+price = 60000
+mass = 9000.0
+power = 42000.0
+top_speed = 30.0
+grip = 0.9
+brake = 0.9
+steer_angle = 0.45
+drift = 0.6
+drive = "RWD"
+length = 9.0
+width = 2.5
+height = 3.6
+wheel_radius = 0.52
+seats = 2
+rarity = 0.1
+gears = 8
+engine_pitch = 0.55
+fuel_capacity = 200.0
+boot_slots = 12
+colors = PackedColorArray(0.78431374, 0.11764706, 0.11764706, 1, 0.12156863, 0.22745098, 0.47058824, 1, 0.9490196, 0.9490196, 0.9490196, 1)
+dealer = "dealer_docks"
+spawn_weight = 0.5
+districts = PackedStringArray()
+description = "Scanio Haulier — lorry, 67 mph top speed."

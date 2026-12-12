@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_a2n8d"]
+
+[resource]
+script = ExtResource("1_a2n8d")
+id = "transporter"
+display_name = "Transporter"
+make = "Fjord"
+category = "van"
+body = "van"
+price = 8000
+mass = 1900.0
+power = 8500.0
+top_speed = 44.0
+grip = 0.95
+brake = 0.95
+steer_angle = 0.55
+drift = 0.5
+drive = "RWD"
+length = 5.0
+width = 1.98
+height = 2.0
+wheel_radius = 0.36
+seats = 3
+rarity = 0.05
+gears = 6
+engine_pitch = 0.8
+fuel_capacity = 50.0
+boot_slots = 12
+colors = PackedColorArray(0.9490196, 0.9490196, 0.9490196, 1, 0.12156863, 0.22745098, 0.47058824, 1, 0.78431374, 0.78431374, 0.78431374, 1)
+dealer = "dealer_docks"
+spawn_weight = 2.0
+districts = PackedStringArray()
+description = "Fjord Transporter — van, 98 mph top speed."

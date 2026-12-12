@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_ts357"]
+
+[resource]
+script = ExtResource("1_ts357")
+id = "h_hot_wheels"
+display_name = "Hot Wheels"
+kind = "steal_vehicle"
+faction = "motor_club"
+difficulty = 2
+base_reward = 2500
+rep_reward = 20
+police_chance = 0.4
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "Clutch wants a Golfer GTI for a client. Find one, nick it, bring it to Arch 42."
+success_text = "Clean motor. You've got hands, mate."
+repeatable = false

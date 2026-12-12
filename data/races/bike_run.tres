@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_7ntp5"]
+
+[resource]
+script = ExtResource("1_7ntp5")
+id = "bike_run"
+display_name = "Northern Line Bike Run"
+kind = "motorcycle"
+legal = false
+vehicle_class = "motorcycle"
+entry_fee = 250
+prize = 3000
+checkpoints = PackedVector3Array(-560, 0, -440, -400, 0, -430, -150, 0, -446, 100, 0, -432, 350, 0, -442)
+championship_races = PackedStringArray()
+description = "Motorcycles only along Northern Way."

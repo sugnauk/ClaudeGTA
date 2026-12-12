@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_g4v5o"]
+
+[resource]
+script = ExtResource("1_g4v5o")
+id = "south_sprint"
+display_name = "Old Kent Road Sprint"
+legal = false
+prize = 1800
+checkpoints = PackedVector3Array(-440, 0, 242, -300, 0, 272, -170, 0, 252, -40, 0, 262, 80, 0, 272, 220, 0, 248)
+championship_races = PackedStringArray()
+description = "Illegal street race along the Old Kent Road."

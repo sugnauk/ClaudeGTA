@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_ux06o"]
+
+[resource]
+script = ExtResource("1_ux06o")
+id = "h_bank"
+display_name = "Sterling Work"
+kind = "heist"
+faction = "consortium"
+min_rep = 60
+difficulty = 5
+base_reward = 250000
+rep_reward = 60
+police_chance = 1.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "The big one. Hit Sterling & Crowe's vault. You'll need a fast car and nerves of steel."
+success_text = "You're in the papers tomorrow. Anonymously, of course."
+repeatable = false

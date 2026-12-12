@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_7f5yk"]
+
+[resource]
+script = ExtResource("1_7f5yk")
+id = "h_derby"
+display_name = "Docklands Derby"
+kind = "race"
+faction = "motor_club"
+min_rep = 20
+difficulty = 3
+base_reward = 12000
+rep_reward = 30
+police_chance = 0.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "The club's championship decider at the Docklands Circuit. Win and you're one of us."
+success_text = "Welcome to the club, properly."
+repeatable = false

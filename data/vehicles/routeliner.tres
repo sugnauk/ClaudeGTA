@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_yl1cx"]
+
+[resource]
+script = ExtResource("1_yl1cx")
+id = "routeliner"
+display_name = "Routeliner DD"
+make = "Transport for London"
+category = "bus"
+body = "bus_dd"
+price = 220000
+mass = 12000.0
+power = 52000.0
+top_speed = 24.0
+grip = 0.9
+brake = 0.9
+steer_angle = 0.5
+drift = 0.7
+drive = "RWD"
+length = 10.2
+width = 2.5
+height = 4.3
+wheel_radius = 0.52
+seats = 40
+rarity = 0.1
+gears = 4
+engine_pitch = 0.5
+fuel_capacity = 200.0
+boot_slots = 5
+colors = PackedColorArray(0.76862746, 0.05490196, 0.05490196, 1)
+spawn_weight = 0.5
+districts = PackedStringArray()
+description = "Transport for London Routeliner DD — bus, 53 mph top speed."

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_22khu"]
+
+[resource]
+script = ExtResource("1_22khu")
+id = "proc_race"
+display_name = "Street Race Contract"
+kind = "race"
+faction = "motor_club"
+difficulty = 2
+base_reward = 1500
+rep_reward = 12
+police_chance = 0.3
+required_items = PackedStringArray()
+briefing = "Win this one and the club will notice you."

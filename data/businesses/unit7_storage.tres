@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_irn6c"]
+
+[resource]
+script = ExtResource("1_irn6c")
+id = "unit7_storage"
+display_name = "Hackney Wick Storage"
+category = "warehouse"
+site = "warehouse_east"
+price = 900000
+base_revenue = 600
+base_costs = 150
+employee_wage = 18
+stock_cost = 1.0
+stock_per_hour = 10.0
+upgrades = PackedStringArray("Security", "Racking", "Loading Bay")
+uses_vehicles = true

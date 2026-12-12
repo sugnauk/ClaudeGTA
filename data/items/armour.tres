@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_ruycx"]
+
+[resource]
+script = ExtResource("1_ruycx")
+id = "armour"
+display_name = "Stab Vest"
+kind = "armour"
+price = 1200
+shops = PackedStringArray("gunsmith", "hardware")
+description = "Restores armour to 100."

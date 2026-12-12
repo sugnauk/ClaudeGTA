@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_lubtx"]
+
+[resource]
+script = ExtResource("1_lubtx")
+id = "ambulance"
+display_name = "Ambulance"
+make = "Fjord"
+category = "emergency"
+body = "ambulance"
+price = 0
+mass = 3200.0
+power = 12000.0
+top_speed = 44.0
+steer_angle = 0.52
+drift = 0.5
+drive = "RWD"
+length = 6.2
+width = 2.1
+height = 2.7
+wheel_radius = 0.38
+rarity = 0.0
+gears = 6
+engine_pitch = 0.75
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.9490196, 0.9019608, 0, 1)
+spawn_weight = 0.15
+districts = PackedStringArray()
+siren = true
+description = "Fjord Ambulance — emergency, 98 mph top speed."

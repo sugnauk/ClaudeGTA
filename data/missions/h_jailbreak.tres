@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_30e3u"]
+
+[resource]
+script = ExtResource("1_30e3u")
+id = "h_jailbreak"
+display_name = "Breaking Out"
+kind = "escape"
+faction = "independents"
+min_rep = 20
+difficulty = 4
+base_reward = 8000
+rep_reward = 25
+police_chance = 0.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "One of Ray's lads is in HMP Wandle. Get arrested on purpose, find him, then break out together."
+success_text = "Legend. They'll be talking about that one for years."
+repeatable = false

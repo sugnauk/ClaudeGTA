@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_oy75v"]
+
+[resource]
+script = ExtResource("1_oy75v")
+id = "repair_kit"
+display_name = "Repair Kit"
+kind = "tool"
+price = 200
+shops = PackedStringArray("hardware")
+description = "Patch up a vehicle anywhere (+30% condition)."

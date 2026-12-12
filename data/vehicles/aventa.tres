@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_wryah"]
+
+[resource]
+script = ExtResource("1_wryah")
+id = "aventa"
+display_name = "Aventa"
+make = "Lamborgino"
+category = "supercar"
+body = "super"
+price = 1500000
+mass = 1575.0
+power = 23500.0
+top_speed = 97.0
+grip = 1.45
+brake = 1.45
+steer_angle = 0.58
+drift = 0.38
+drive = "AWD"
+length = 4.8
+width = 2.03
+height = 1.14
+wheel_radius = 0.36
+seats = 2
+rarity = 0.95
+gears = 7
+engine_pitch = 1.4
+fuel_capacity = 50.0
+boot_slots = 2
+colors = PackedColorArray(0.47843137, 0.78039217, 0.047058824, 1, 1, 0.54901963, 0, 1, 0.06666667, 0.06666667, 0.06666667, 1, 1, 1, 1, 1)
+dealer = "dealer_west"
+spawn_weight = 0.02
+districts = PackedStringArray("west", "canary", "central")
+description = "Lamborgino Aventa — supercar, 216 mph top speed."

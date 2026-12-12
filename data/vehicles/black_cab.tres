@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_vvy8j"]
+
+[resource]
+script = ExtResource("1_vvy8j")
+id = "black_cab"
+display_name = "TX Cab"
+make = "London Taxi Co."
+category = "taxi"
+body = "taxi"
+price = 55000
+mass = 2000.0
+power = 8200.0
+top_speed = 42.0
+steer_angle = 0.68
+drift = 0.5
+drive = "RWD"
+length = 4.85
+width = 1.94
+height = 1.86
+wheel_radius = 0.35
+seats = 5
+rarity = 0.1
+gears = 6
+engine_pitch = 0.85
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.039215688, 0.039215688, 0.039215688, 1)
+dealer = "dealer_south"
+spawn_weight = 1.6
+districts = PackedStringArray()
+description = "London Taxi Co. TX Cab — taxi, 93 mph top speed."

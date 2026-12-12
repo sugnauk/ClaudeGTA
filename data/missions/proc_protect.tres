@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_3lmad"]
+
+[resource]
+script = ExtResource("1_3lmad")
+id = "proc_protect"
+display_name = "Shipment Protection"
+kind = "protect"
+min_rep = 20
+difficulty = 3
+base_reward = 2600
+rep_reward = 18
+police_chance = 0.25
+complication_chance = 0.6
+required_items = PackedStringArray()
+briefing = "Follow the shipment and make sure it arrives."

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_drtm8"]
+
+[resource]
+script = ExtResource("1_drtm8")
+id = "energy_drink"
+display_name = "Lightning Energy Drink"
+kind = "consumable"
+price = 2
+heal = 8.0
+shops = PackedStringArray("corner_shop")

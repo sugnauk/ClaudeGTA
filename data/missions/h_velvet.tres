@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_6xcir"]
+
+[resource]
+script = ExtResource("1_6xcir")
+id = "h_velvet"
+display_name = "Velvet Rope"
+kind = "protect"
+faction = "night_network"
+difficulty = 2
+base_reward = 2800
+rep_reward = 20
+police_chance = 0.1
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "A DJ needs a lift to FABRIK and some rival promoters want him to miss his set."
+success_text = "He made his set. Sasha owes you one."
+repeatable = false

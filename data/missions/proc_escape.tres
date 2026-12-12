@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_fxoqh"]
+
+[resource]
+script = ExtResource("1_fxoqh")
+id = "proc_escape"
+display_name = "Hot Extraction"
+kind = "escape"
+faction = "independents"
+min_rep = 25
+difficulty = 4
+base_reward = 3500
+rep_reward = 22
+police_chance = 0.0
+required_items = PackedStringArray()
+briefing = "Pick up the package, then lose the police tail."

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_pm32w"]
+
+[resource]
+script = ExtResource("1_pm32w")
+id = "southside_motors"
+display_name = "Southside Motors"
+category = "dealership"
+site = "dealer_south"
+price = 2400000
+base_revenue = 1500
+base_costs = 500
+max_employees = 6
+employee_wage = 28
+stock_cost = 30.0
+stock_per_hour = 2.0
+upgrades = PackedStringArray("Finance Desk", "Detailing", "Online Listings")
+uses_vehicles = true

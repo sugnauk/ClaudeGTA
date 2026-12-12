@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_how2s"]
+
+[resource]
+script = ExtResource("1_how2s")
+id = "proc_deliver"
+display_name = "Drop-off Run"
+base_reward = 600
+rep_reward = 8
+time_limit = 240.0
+police_chance = 0.25
+complication_chance = 0.25
+required_items = PackedStringArray()
+item_given = "package"
+briefing = "Take this package to the drop and don't open it."

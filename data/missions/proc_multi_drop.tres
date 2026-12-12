@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_mnxq1"]
+
+[resource]
+script = ExtResource("1_mnxq1")
+id = "proc_multi_drop"
+display_name = "Multi Drop-off"
+faction = "borough_syndicate"
+min_rep = 10
+difficulty = 2
+base_reward = 1400
+rep_reward = 14
+time_limit = 420.0
+police_chance = 0.3
+complication_chance = 0.35
+required_items = PackedStringArray()
+item_given = "snow_parcel"
+briefing = "Three customers, three parcels. Keep moving."

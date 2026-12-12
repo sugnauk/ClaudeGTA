@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_t3ki6"]
+
+[resource]
+script = ExtResource("1_t3ki6")
+id = "fabrik"
+display_name = "FABRIK Nightclub"
+category = "nightclub"
+site = "nightclub"
+price = 1800000
+base_revenue = 1400
+base_costs = 420
+max_employees = 10
+employee_wage = 25
+stock_cost = 4.0
+stock_per_hour = 10.0
+upgrades = PackedStringArray("VIP Area", "Resident DJ", "Light Rig")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_60sj1"]
+
+[resource]
+script = ExtResource("1_60sj1")
+id = "proc_combat"
+display_name = "Turf Dispute"
+kind = "combat"
+faction = "borough_syndicate"
+min_rep = 20
+difficulty = 3
+base_reward = 1800
+rep_reward = 20
+police_chance = 0.5
+complication_chance = 0.0
+required_items = PackedStringArray()
+briefing = "Rivals are on our corner. Move them on."

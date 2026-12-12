@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_oo51b"]
+
+[resource]
+script = ExtResource("1_oo51b")
+id = "consortium"
+display_name = "The Consortium"
+leader = "Sir Julian Ashcombe"
+contact_site = "gang_consortium"
+color = Color(0.6039216, 0.6039216, 0.6039216, 1)
+territory = PackedStringArray("canary", "west", "central")
+specialities = PackedStringArray("high-value contracts", "corporate jobs", "luxury assets")
+rivals = PackedStringArray("docklands_collective")
+vehicles = PackedStringArray("db_vantage", "range_rogue", "jagwire_xe")
+outfit_top = 3
+mission_templates = PackedStringArray("heist", "retrieve", "investigate", "escape", "transport")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "Old money and new finance. They only call people who've proven themselves."

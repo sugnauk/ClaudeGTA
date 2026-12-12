@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_hvomb"]
+
+[resource]
+script = ExtResource("1_hvomb")
+id = "ammo_shells"
+display_name = "Shotgun Shells (x6)"
+kind = "ammo"
+price = 90
+illegal = true
+stack = 60
+shops = PackedStringArray("gunsmith")

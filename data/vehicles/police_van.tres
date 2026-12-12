@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_r30cu"]
+
+[resource]
+script = ExtResource("1_r30cu")
+id = "police_van"
+display_name = "Police Carrier"
+make = "Mercer"
+category = "police"
+body = "van"
+price = 0
+mass = 2400.0
+power = 10500.0
+top_speed = 46.0
+brake = 1.05
+steer_angle = 0.52
+drift = 0.5
+drive = "RWD"
+length = 5.9
+width = 2.0
+height = 2.4
+wheel_radius = 0.37
+seats = 6
+rarity = 0.0
+gears = 6
+engine_pitch = 0.75
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.9607843, 0.9607843, 0.9607843, 1)
+spawn_weight = 0.0
+districts = PackedStringArray()
+siren = true
+description = "Mercer Police Carrier — police, 102 mph top speed."

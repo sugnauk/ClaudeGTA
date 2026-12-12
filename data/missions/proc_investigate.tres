@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_vtsep"]
+
+[resource]
+script = ExtResource("1_vtsep")
+id = "proc_investigate"
+display_name = "Find the Grass"
+kind = "investigate"
+faction = "night_network"
+min_rep = 15
+difficulty = 2
+base_reward = 1500
+rep_reward = 15
+time_limit = 300.0
+police_chance = 0.1
+required_items = PackedStringArray()
+briefing = "Search the area for clues, find who's been talking."

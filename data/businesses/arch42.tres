@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BusinessData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/business_data.gd" id="1_dihfe"]
+
+[resource]
+script = ExtResource("1_dihfe")
+id = "arch42"
+display_name = "Arch 42 Salvage"
+category = "salvage"
+site = "chop_shop"
+price = 500000
+base_revenue = 380
+base_costs = 100
+employee_wage = 20
+stock_cost = 0.0
+stock_per_hour = 0.0
+upgrades = PackedStringArray("Crusher", "Parts Network", "Fake Plates")
+uses_vehicles = true

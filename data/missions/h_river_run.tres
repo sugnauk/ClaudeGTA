@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_drorr"]
+
+[resource]
+script = ExtResource("1_drorr")
+id = "h_river_run"
+display_name = "River Run"
+kind = "transport"
+faction = "docklands_collective"
+difficulty = 2
+base_reward = 3000
+rep_reward = 20
+time_limit = 300.0
+police_chance = 0.5
+vehicle_requirement = "van"
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "Maggie needs a van of 'imported goods' moved from the Docklands to Hackney Wick before the morning shift."
+success_text = "Not a scratch on it. Maggie's impressed."
+repeatable = false

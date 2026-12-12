@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_olxw0"]
+
+[resource]
+script = ExtResource("1_olxw0")
+id = "clapham_house"
+display_name = "Terraced House, Clapham"
+kind = "house"
+site = "house_south"
+price = 145000
+garage_slots = 1
+stash_slots = 20
+planning = true
+description = "Victorian terrace with a lock-up out back."

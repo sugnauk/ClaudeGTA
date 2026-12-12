@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_qpmi0"]
+
+[resource]
+script = ExtResource("1_qpmi0")
+id = "knife"
+display_name = "Kitchen Knife"
+kind = "weapon"
+price = 30
+illegal = true
+stack = 1
+weapon_kind = "knife"
+damage = 35.0
+fire_rate = 2.0
+range_m = 1.3
+shops = PackedStringArray("hardware")

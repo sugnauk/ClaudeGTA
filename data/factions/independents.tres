@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_b44b1"]
+
+[resource]
+script = ExtResource("1_b44b1")
+id = "independents"
+display_name = "Independent Contractors"
+leader = "'The Fixer' (Ray)"
+contact_site = "gang_independent"
+color = Color(0.8784314, 0.8784314, 0.8784314, 1)
+territory = PackedStringArray()
+specialities = PackedStringArray("freelance", "mercenary", "miscellaneous")
+rivals = PackedStringArray()
+vehicles = PackedStringArray("corsette", "transporter")
+outfit_top = 0
+outfit_color = 5
+mission_templates = PackedStringArray("deliver", "collect", "transport", "investigate", "protect", "steal_vehicle", "combat", "escape")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "No colours, no loyalty — just work for whoever pays, booked from a pub back room."

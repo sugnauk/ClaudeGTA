@@ -176,6 +176,10 @@ func save_settings() -> void:
 func apply_settings() -> void:
 	var bus := AudioServer.get_bus_index("Master")
 	AudioServer.set_bus_volume_db(bus, linear_to_db(maxf(0.0001, settings.master_volume)))
+	var am := get_node_or_null("/root/AudioManager")
+	if am and am.is_node_ready():
+		am.apply_volumes()
+	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_ENABLED)
 
 # ---------------------------------------------------------------- helpers
 func toast(text: String, kind: String = "info") -> void:

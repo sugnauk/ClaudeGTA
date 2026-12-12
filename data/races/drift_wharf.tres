@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_gnv08"]
+
+[resource]
+script = ExtResource("1_gnv08")
+id = "drift_wharf"
+display_name = "Wharf Drift Session"
+kind = "drift"
+entry_fee = 150
+prize = 2000
+opponents = 0
+checkpoints = PackedVector3Array()
+use_circuit = true
+championship_races = PackedStringArray()
+description = "Score 15,000 drift points around the circuit."

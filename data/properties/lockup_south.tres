@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PropertyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/property_data.gd" id="1_weajr"]
+
+[resource]
+script = ExtResource("1_weajr")
+id = "lockup_south"
+display_name = "Railway Lock-up, Walworth"
+kind = "garage"
+site = "lockup_south"
+price = 12000
+garage_slots = 2
+description = "A damp lock-up for two cars. No questions asked."

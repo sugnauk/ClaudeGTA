@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_fp21t"]
+
+[resource]
+script = ExtResource("1_fp21t")
+id = "street_twin"
+display_name = "Street Twin"
+make = "Triumf"
+category = "motorcycle"
+body = "motorbike"
+price = 11000
+mass = 300.0
+power = 3600.0
+top_speed = 58.0
+grip = 1.2
+brake = 1.1
+steer_angle = 0.55
+drift = 0.5
+drive = "RWD"
+length = 2.1
+width = 0.75
+height = 1.1
+wheel_radius = 0.32
+seats = 2
+rarity = 0.3
+gears = 6
+engine_pitch = 1.3
+fuel_capacity = 12.0
+boot_slots = 2
+colors = PackedColorArray(0.81960785, 0.05882353, 0.05882353, 1, 0.9490196, 0.7607843, 0, 1, 0.05882353, 0.05882353, 0.05882353, 1, 0.9607843, 0.9607843, 0.9607843, 1, 0.078431375, 0.27450982, 0.78431374, 1, 0.18039216, 0.54509807, 0.34117648, 1, 1, 0.41568628, 0, 1, 0.47843137, 0.49803922, 0.52156866, 1)
+dealer = "dealer_docks"
+spawn_weight = 0.5
+districts = PackedStringArray()
+description = "Triumf Street Twin — motorcycle, 129 mph top speed."

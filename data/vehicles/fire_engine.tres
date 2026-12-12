@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_4frtt"]
+
+[resource]
+script = ExtResource("1_4frtt")
+id = "fire_engine"
+display_name = "Fire Engine"
+make = "Scanio"
+category = "emergency"
+body = "fire"
+price = 0
+mass = 11000.0
+power = 48000.0
+top_speed = 30.0
+grip = 0.9
+brake = 0.95
+steer_angle = 0.48
+drift = 0.6
+drive = "RWD"
+length = 8.5
+width = 2.5
+height = 3.2
+wheel_radius = 0.5
+seats = 6
+rarity = 0.0
+gears = 6
+engine_pitch = 0.55
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.76862746, 0.05490196, 0.05490196, 1)
+spawn_weight = 0.08
+districts = PackedStringArray()
+siren = true
+description = "Scanio Fire Engine — emergency, 67 mph top speed."

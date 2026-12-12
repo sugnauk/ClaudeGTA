@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_8f4a2"]
+
+[resource]
+script = ExtResource("1_8f4a2")
+id = "range_rogue"
+display_name = "Range Rogue"
+make = "Landrover"
+category = "suv"
+body = "suv"
+price = 85000
+mass = 2300.0
+power = 14500.0
+top_speed = 62.0
+grip = 1.05
+brake = 1.1
+steer_angle = 0.55
+drift = 0.45
+drive = "AWD"
+length = 5.0
+width = 2.0
+height = 1.85
+wheel_radius = 0.4
+seats = 5
+rarity = 0.4
+gears = 8
+engine_pitch = 0.85
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.0627451, 0.0627451, 0.0627451, 1, 0.9411765, 0.9411765, 0.9411765, 1, 0.22745098, 0.24705882, 0.26666668, 1, 0.16862746, 0.22745098, 0.16862746, 1)
+dealer = "dealer_west"
+spawn_weight = 0.6
+districts = PackedStringArray("west", "canary", "central")
+description = "Landrover Range Rogue — suv, 138 mph top speed."

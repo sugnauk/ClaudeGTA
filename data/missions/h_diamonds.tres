@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_qsllf"]
+
+[resource]
+script = ExtResource("1_qsllf")
+id = "h_diamonds"
+display_name = "Hatton Garden Shine"
+kind = "heist"
+faction = "consortium"
+min_rep = 30
+difficulty = 4
+base_reward = 45000
+rep_reward = 40
+police_chance = 1.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "The Consortium wants the stones from Hatton Gems. Smash the cases, grab the diamonds, get clean."
+success_text = "Exquisite. Sir Julian sends his regards."
+repeatable = false

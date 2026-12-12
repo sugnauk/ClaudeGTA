@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_k2tfo"]
+
+[resource]
+script = ExtResource("1_k2tfo")
+id = "proc_transport"
+display_name = "Contraband Transport"
+kind = "transport"
+faction = "docklands_collective"
+min_rep = 15
+difficulty = 2
+base_reward = 1800
+rep_reward = 15
+time_limit = 360.0
+police_chance = 0.35
+complication_chance = 0.3
+vehicle_requirement = "van"
+required_items = PackedStringArray()
+briefing = "Move the van between districts without attracting the Old Bill."

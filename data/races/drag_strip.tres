@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_ji5xe"]
+
+[resource]
+script = ExtResource("1_ji5xe")
+id = "drag_strip"
+display_name = "Silvertown Drag"
+kind = "drag"
+legal = false
+entry_fee = 300
+prize = 2500
+opponents = 1
+checkpoints = PackedVector3Array(560, 0, 330, 560, 0, 470)
+championship_races = PackedStringArray()
+description = "Quarter-mile, two cars, no excuses."

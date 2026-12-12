@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="FactionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/faction_data.gd" id="1_u5i70"]
+
+[resource]
+script = ExtResource("1_u5i70")
+id = "night_network"
+display_name = "The Night Network"
+leader = "Sasha Volkova"
+contact_site = "gang_night"
+color = Color(0.6901961, 0.14901961, 1, 1)
+territory = PackedStringArray("east", "central")
+specialities = PackedStringArray("nightclubs", "nightlife", "commercial fronts")
+rivals = PackedStringArray("borough_syndicate")
+vehicles = PackedStringArray("range_rogue", "black_cab")
+outfit_top = 3
+outfit_color = 9
+mission_templates = PackedStringArray("deliver", "protect", "investigate", "collect", "combat")
+tier_names = PackedStringArray("Outsider", "Associate", "Trusted", "Lieutenant", "Inner Circle")
+tier_rewards = PackedStringArray("", "Better contracts", "10% discount at contacts", "Backup on request & higher payouts", "Faction heists unlocked")
+description = "Promoters, door staff and fixers who own the night from Shoreditch to Soho."

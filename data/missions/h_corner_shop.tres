@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_a0elw"]
+
+[resource]
+script = ExtResource("1_a0elw")
+id = "h_corner_shop"
+display_name = "The Corner Shop Job"
+kind = "rob"
+faction = "borough_syndicate"
+min_rep = 10
+difficulty = 2
+base_reward = 0
+rep_reward = 25
+police_chance = 1.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "The Locali on the High Street isn't paying protection. Rob it and lose the police."
+success_text = "Message received. Keep half."
+repeatable = false

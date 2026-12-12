@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_uur81"]
+
+[resource]
+script = ExtResource("1_uur81")
+id = "cargo_crate"
+display_name = "Cargo Crate"
+price = 0
+shops = PackedStringArray()

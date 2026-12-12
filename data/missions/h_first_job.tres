@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_tcgmh"]
+
+[resource]
+script = ExtResource("1_tcgmh")
+id = "h_first_job"
+display_name = "Welcome to the Estate"
+faction = "borough_syndicate"
+base_reward = 750
+rep_reward = 15
+police_chance = 0.0
+required_items = PackedStringArray()
+handcrafted = true
+briefing = "Big D wants to see if you can be trusted. Drop a package at the pub, no detours."
+success_text = "Nice one. There's more where that came from."
+repeatable = false

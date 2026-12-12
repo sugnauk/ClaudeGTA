@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_byob5"]
+
+[resource]
+script = ExtResource("1_byob5")
+id = "police_3er"
+display_name = "Police 3er Touring"
+make = "Bavaria"
+category = "police"
+body = "estate"
+price = 0
+mass = 1600.0
+power = 11000.0
+top_speed = 66.0
+grip = 1.15
+brake = 1.2
+steer_angle = 0.58
+drift = 0.38
+drive = "RWD"
+length = 4.7
+width = 1.82
+height = 1.5
+wheel_radius = 0.34
+rarity = 0.0
+gears = 6
+engine_pitch = 0.95
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.9607843, 0.9607843, 0.9607843, 1)
+spawn_weight = 0.0
+districts = PackedStringArray()
+siren = true
+description = "Bavaria Police 3er Touring — police, 147 mph top speed."

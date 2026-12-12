@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_b328r"]
+
+[resource]
+script = ExtResource("1_b328r")
+id = "crowbar"
+display_name = "Crowbar"
+kind = "weapon"
+price = 45
+stack = 1
+weapon_kind = "crowbar"
+damage = 24.0
+fire_rate = 1.6
+range_m = 1.7
+shops = PackedStringArray("hardware")

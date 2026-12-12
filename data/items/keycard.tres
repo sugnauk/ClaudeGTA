@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/item_data.gd" id="1_ldcmm"]
+
+[resource]
+script = ExtResource("1_ldcmm")
+id = "keycard"
+display_name = "Service Keycard"
+kind = "tool"
+price = 0
+illegal = true
+stack = 1
+shops = PackedStringArray()
+description = "Opens the prison maintenance gate."

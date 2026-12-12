@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RaceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/race_data.gd" id="1_6kuth"]
+
+[resource]
+script = ExtResource("1_6kuth")
+id = "hatch_cup"
+display_name = "Hatchback Cup"
+kind = "circuit"
+vehicle_class = "hatchback"
+entry_fee = 300
+prize = 3500
+laps = 2
+opponents = 4
+checkpoints = PackedVector3Array()
+use_circuit = true
+championship_races = PackedStringArray()
+description = "Hatchbacks only — two laps."

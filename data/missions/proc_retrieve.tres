@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MissionTemplate" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/mission_template.gd" id="1_nfxfl"]
+
+[resource]
+script = ExtResource("1_nfxfl")
+id = "proc_retrieve"
+display_name = "Cargo Retrieval"
+kind = "retrieve"
+faction = "docklands_collective"
+min_rep = 10
+difficulty = 3
+base_reward = 2200
+rep_reward = 16
+time_limit = 360.0
+police_chance = 0.3
+complication_chance = 0.5
+required_items = PackedStringArray()
+briefing = "Some lads nicked our cargo. Get it back."

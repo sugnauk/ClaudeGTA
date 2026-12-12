@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="VehicleData" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/vehicle_data.gd" id="1_y3tfe"]
+
+[resource]
+script = ExtResource("1_y3tfe")
+id = "bavaria3"
+display_name = "3er"
+make = "Bavaria"
+category = "saloon"
+body = "saloon"
+price = 22000
+mass = 1500.0
+power = 9500.0
+top_speed = 64.0
+grip = 1.08
+brake = 1.1
+steer_angle = 0.58
+drift = 0.38
+drive = "RWD"
+length = 4.7
+width = 1.82
+height = 1.44
+wheel_radius = 0.34
+rarity = 0.25
+gears = 6
+engine_pitch = 0.95
+fuel_capacity = 50.0
+boot_slots = 5
+colors = PackedColorArray(0.78431374, 0.78431374, 0.78431374, 1, 0.101960786, 0.101960786, 0.101960786, 1, 0.9490196, 0.9490196, 0.9490196, 1, 0.5411765, 0.0627451, 0.0627451, 1, 0.12156863, 0.22745098, 0.47058824, 1, 0.22745098, 0.24705882, 0.26666668, 1, 0.35686275, 0.42745098, 0.22745098, 1, 0.70980394, 0.63529414, 0.47843137, 1, 0.8156863, 0.41568628, 0.07058824, 1, 0.17254902, 0.43137255, 0.5411765, 1)
+dealer = "dealer_west"
+spawn_weight = 1.6
+districts = PackedStringArray()
+description = "Bavaria 3er — saloon, 143 mph top speed."
