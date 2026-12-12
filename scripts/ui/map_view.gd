@@ -9,6 +9,8 @@ var rotate_with_cam := true
 var scale_px := 0.9          # pixels per metre
 var center := Vector2.ZERO   # world XZ at view centre
 var dragging := false
+var _press_at := Vector2.ZERO
+var _drag_dist := 0.0
 var round_mask := false
 var _road_cache: Array = []  # [[a, b, w, kind]]
 var _cache_built := false
@@ -75,11 +77,21 @@ func _gui_input(event: InputEvent) -> void:
 			_zoom(1.0 / 1.15, event.position)
 		elif event.button_index == MOUSE_BUTTON_LEFT:
 			dragging = event.pressed
+			if event.pressed:
+				_press_at = event.position
+				_drag_dist = 0.0
+			elif _drag_dist < 14.0:
+				# a tap / click without dragging sets the waypoint (works with touch)
+				var wt := view_to_world(event.position)
+				UIManager.set_waypoint(Vector3(wt.x, 0, wt.y))
 		elif event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
 			var w := view_to_world(event.position)
 			UIManager.set_waypoint(Vector3(w.x, 0, w.y))
 	elif event is InputEventMouseMotion and dragging:
+		_drag_dist += event.relative.length()
 		center -= event.relative / scale_px
+	elif event is InputEventMagnifyGesture:
+		_zoom(event.factor, event.position)
 
 func _zoom(f: float, at: Vector2) -> void:
 	var before := view_to_world(at)

@@ -6,7 +6,7 @@ This is the persistent checklist required by §32. Each line maps a section of t
 * `[~]` partly done or simplified (the notes say what is missing)
 * `[ ]` not started
 
-Re-verify with `tools/check.sh`, `tests/play_test.gd` (first-loop end-to-end) and `tests/events_test.gd`.
+Re-verify with `tools/check.sh`, `tests/play_test.gd` (first-loop end-to-end), `tests/events_test.gd` and `tests/touch_test.gd`.
 
 ## §2 Technical
 - [x] Godot 4.8, GDScript, Jolt physics (`project.godot`)
@@ -14,6 +14,7 @@ Re-verify with `tools/check.sh`, `tests/play_test.gd` (first-loop end-to-end) an
 - [x] Modular, data-driven: 30 autoload managers; Godot Resources in `data/` (vehicles, items, factions, missions, properties, businesses, races)
 - [x] Chunk streaming (`world_streaming_manager.gd`), visibility-range LOD on buildings/props, pooled ambient peds/traffic, distance-based simulation (NPC think LOD, AI only near player), simplified box collision
 - [x] Keyboard + mouse + controller bindings (`project.godot` input map; listed in Controls menu)
+- [x] Mobile touch controls for the web build (`scripts/ui/touch_controls.gd`): multi-touch stick, drag-look, context buttons for walking and driving, touch-friendly map, lighter graphics defaults on phones
 - [x] Persistent local saves
 - [~] PC/Steam: Windows/Linux export presets exist; Steam integration is Phase 7
 - [~] 60 FPS @1080p: quality presets (Low/Med/High) in Settings; not yet profiled on mid-range hardware

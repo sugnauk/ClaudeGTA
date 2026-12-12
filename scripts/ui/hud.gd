@@ -102,7 +102,31 @@ func _ready() -> void:
 	Game.subtitle.connect(_on_subtitle)
 	MissionManager.objective_changed.connect(func(t): objective_l.text = t)
 	JobManager.job_changed.connect(func(t): job_l.text = t)
-	InteractionManager.prompt_changed.connect(func(t): prompt_l.text = ("[F]  " + t) if t != "" else "")
+	InteractionManager.prompt_changed.connect(func(t): prompt_l.text = (("[USE]  " if UIManager.touch_mode else "[F]  ") + t) if t != "" else "")
+
+## Touch layout moves the minimap, bars and vehicle panel to the top-left so the
+## bottom corners are free for the virtual stick and buttons.
+func set_touch_layout(on: bool) -> void:
+	if on:
+		minimap.position = Vector2(30, 205)
+		minimap.size = Vector2(230, 230)
+		for i in 3:
+			var b: ProgressBar = [hp_bar, ar_bar, st_bar][i]
+			b.position = Vector2(30, 440 + i * 10)
+			b.size.x = 230
+		veh_panel.position = Vector2(280, 205)
+		weapon_l.position = Vector2(1490, 128)
+		toasts.position = Vector2(1430, 180)
+	else:
+		minimap.position = Vector2(30, 760)
+		minimap.size = Vector2(290, 290)
+		for i in 3:
+			var b: ProgressBar = [hp_bar, ar_bar, st_bar][i]
+			b.position = Vector2(30, 1056 + i * 10)
+			b.size.x = 290
+		veh_panel.position = Vector2(1580, 820)
+		weapon_l.position = Vector2(1490, 990)
+		toasts.position = Vector2(1430, 160)
 
 func _label(pos: Vector2, fs: int, align: int, w: float = 600) -> Label:
 	var l := Label.new()
@@ -171,7 +195,7 @@ func _process(delta: float) -> void:
 	visible = Game.is_playing and not UIManager.hud_hidden
 	if not visible or p == null or not is_instance_valid(p):
 		return
-	click_l.visible = Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and not UIManager.any_window() and not UIManager.phone_open
+	click_l.visible = not UIManager.touch_mode and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and not UIManager.any_window() and not UIManager.phone_open
 	money_l.text = Game.money_str(EconomyManager.cash) + ("   bank " + Game.money_str(EconomyManager.bank) if EconomyManager.bank > 0 else "") + ("   dirty " + Game.money_str(EconomyManager.dirty) if EconomyManager.dirty > 0 else "")
 	rep_l.text = "%s  •  %d rep" % [ReputationManager.stage_name(), ReputationManager.rep]
 	clock_l.text = "%s  Day %d  %s  •  %s" % [TimeManager.weekday(), TimeManager.day, TimeManager.clock_string(), WeatherManager.display_name()]
@@ -203,7 +227,8 @@ func _process(delta: float) -> void:
 	# vehicle
 	var v = p.vehicle
 	veh_panel.visible = v != null
-	weapon_l.position.y = 780 if v else 990
+	if not UIManager.touch_mode:
+		weapon_l.position.y = 780 if v else 990
 	if v:
 		var mph: float = absf(v.speed_fwd) * 2.237
 		var lines := "%d mph   G%s\n" % [int(mph), "R" if v.speed_fwd < -0.5 else str(v.gear)]

@@ -45,6 +45,7 @@ var settings := {
 	"ped_density": 1.0,
 	"show_fps": false,
 	"colorblind_hud": false,
+	"touch_controls": 0,   # 0 auto (on when a touchscreen is used), 1 always on, 2 off
 }
 
 func _ready() -> void:
@@ -158,12 +159,29 @@ func _setup_input() -> void:
 	_key("quick_save", [KEY_F5], [])
 	_key("ui_phone_back", [KEY_BACKSPACE], [JOY_BUTTON_B])
 
+## With on-screen touch controls the emulated mouse clicks that every tap
+## generates must not also fire or aim, so mouse buttons are unbound from those.
+func set_touch_bindings(touch: bool) -> void:
+	for pair in [["attack", MOUSE_BUTTON_LEFT], ["aim", MOUSE_BUTTON_RIGHT]]:
+		for e in InputMap.action_get_events(pair[0]):
+			if e is InputEventMouseButton:
+				InputMap.action_erase_event(pair[0], e)
+		if not touch:
+			var me := InputEventMouseButton.new()
+			me.button_index = pair[1]
+			InputMap.action_add_event(pair[0], me)
+
 # ---------------------------------------------------------------- settings
 func _load_settings() -> void:
 	var cfg := ConfigFile.new()
 	if cfg.load("user://settings.cfg") == OK:
 		for k in settings.keys():
 			settings[k] = cfg.get_value("settings", k, settings[k])
+	elif OS.has_feature("web_android") or OS.has_feature("web_ios") or OS.has_feature("mobile"):
+		# first run on a phone/tablet: lighter defaults
+		settings.quality = 0
+		settings.traffic_density = 0.7
+		settings.ped_density = 0.6
 	apply_settings()
 
 func save_settings() -> void:

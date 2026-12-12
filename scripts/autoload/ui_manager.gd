@@ -27,6 +27,9 @@ var blips := {}
 var hud_hidden := false
 var _blip_t := 0.0
 var theme: Theme
+var touch: TouchControls
+var map_hint: Label
+var touch_mode := false
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -43,6 +46,10 @@ func _ready() -> void:
 	root.add_child(hud)
 	_build_phone()
 	_build_map()
+	touch = TouchControls.new()
+	root.add_child(touch)
+	var tc := int(Game.settings.get("touch_controls", 0))
+	set_touch_mode(tc == 1 or (tc == 0 and DisplayServer.is_touchscreen_available()))
 	fade_rect = ColorRect.new()
 	fade_rect.color = Color(0, 0, 0, 0)
 	fade_rect.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -77,6 +84,21 @@ func _make_theme() -> Theme:
 	t.set_color("font_disabled_color", "Button", Color(0.45, 0.45, 0.45))
 	return t
 
+func set_touch_mode(on: bool) -> void:
+	touch_mode = on
+	touch.enabled = on
+	if not on:
+		touch.release_all()
+	Game.set_touch_bindings(on)
+	hud.set_touch_layout(on)
+	if map_hint:
+		map_hint.text = ("Drag to pan • Pinch or +/− to zoom • Tap to set waypoint" if on else "Drag to pan • Wheel to zoom • Click to set waypoint • M / Esc to close")
+	if on:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+func any_window_blocking() -> bool:
+	return windows.size() > 0 or (menu != null and is_instance_valid(menu))
+
 func any_window() -> bool:
 	return windows.size() > 0 or map_panel.visible or (menu != null and is_instance_valid(menu))
 
@@ -84,7 +106,7 @@ func _update_mouse() -> void:
 	var need := any_window() or phone_open or not Game.is_playing
 	if need:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
-	elif not OS.has_feature("web"):
+	elif not OS.has_feature("web") and not touch_mode:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	# On web, pointer lock needs a user gesture: captured on next click in _input.
 	Game.paused_by_ui = any_window() or phone_open
@@ -92,7 +114,7 @@ func _update_mouse() -> void:
 
 # ================================================================ input
 func _input(event: InputEvent) -> void:
-	if event is InputEventMouseButton and event.pressed and Game.is_playing and not any_window() and not phone_open:
+	if event is InputEventMouseButton and event.pressed and Game.is_playing and not any_window() and not phone_open and not touch_mode:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -885,10 +907,25 @@ func _build_map() -> void:
 	map_view.size = Vector2(1800, 960)
 	map_view.mouse_filter = Control.MOUSE_FILTER_STOP
 	map_panel.add_child(map_view)
-	var hint := Label.new()
-	hint.text = "Drag to pan • Wheel to zoom • Right-click to set waypoint • M / Esc to close"
-	hint.position = Vector2(70, 1025)
-	map_panel.add_child(hint)
+	map_hint = Label.new()
+	map_hint.text = "Drag to pan • Wheel to zoom • Click to set waypoint • M / Esc to close"
+	map_hint.position = Vector2(70, 1025)
+	map_panel.add_child(map_hint)
+	var zb := HBoxContainer.new()
+	zb.position = Vector2(1560, 1000)
+	map_panel.add_child(zb)
+	for spec in [["  +  ", 1.3], ["  −  ", 1.0 / 1.3]]:
+		var b := Button.new()
+		b.text = spec[0]
+		b.add_theme_font_size_override("font_size", 30)
+		var f: float = spec[1]
+		b.pressed.connect(func(): map_view._zoom(f, map_view.size * 0.5))
+		zb.add_child(b)
+	var cb := Button.new()
+	cb.text = "  Close  "
+	cb.add_theme_font_size_override("font_size", 30)
+	cb.pressed.connect(toggle_map)
+	zb.add_child(cb)
 
 func toggle_map() -> void:
 	map_panel.visible = not map_panel.visible
@@ -1039,6 +1076,10 @@ func _settings_contents(box: Control) -> void:
 	_check(box, "Subtitles", st.subtitles, setter.call("subtitles"))
 	_check(box, "Show FPS / debug stats", st.show_fps, setter.call("show_fps"))
 	_check(box, "Colour-blind friendly HUD", st.colorblind_hud, setter.call("colorblind_hud"))
+	_slider(box, "Touch controls (0 auto, 1 on, 2 off)", st.touch_controls, 0, 2, func(val):
+		st.touch_controls = int(val)
+		Game.save_settings()
+		set_touch_mode(st.touch_controls == 1 or (st.touch_controls == 0 and DisplayServer.is_touchscreen_available())), 1)
 
 func _controls_menu(back: Callable) -> void:
 	var v := _menu_panel("Controls")

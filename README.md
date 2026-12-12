@@ -12,6 +12,13 @@ A third-person open-world voxel crime sandbox set in a fictional, condensed Lond
 
 On web, click the game once to capture the mouse. Esc releases it.
 
+**Phones & tablets:** touch controls appear automatically on a touchscreen; you can also force them on or off in Settings. Play in landscape and tap **FULL** for fullscreen.
+* Left side: a floating stick for walking or steering.
+* Drag anywhere free on the right to look around.
+* On foot: HIT, JUMP, RUN, AIM (toggle), USE (lights up green when there's something to interact with), ROLL, BLOCK, DUCK, RLD, SWAP, RIDE.
+* Driving: GAS, BRAKE, DRIFT (handbrake), EXIT, HORN, LIGHT, RADIO, BACK (look behind), FLIP, plus FIRE when armed.
+* Top-left: PHONE, MAP and pause. On the map, tap to set a waypoint; pinch or use +/− to zoom.
+
 ## Controls (keyboard / mouse; controller also mapped)
 
 | Context | Keys |
@@ -32,7 +39,7 @@ scripts/core/               VoxelBuilder (greedy-ish voxel mesher), DataDB (reso
 data/                       .tres data: vehicles, items, factions, missions, properties, businesses, races
 audio/                      original synthesised music & SFX (tools/gen_audio.py)
 tools/                      check.sh (parse check), generate_data.gd, gen_audio.py, fix_infer.py
-tests/                      runner + end-to-end play_test.gd
+tests/                      runner, play_test.gd (first loop), events_test.gd, touch_test.gd
 docs/                       ROADMAP.md, CHECKLIST.md (spec → implementation status)
 ```
 
