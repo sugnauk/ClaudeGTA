@@ -15,6 +15,11 @@ rep_reward = 30
 police_chance = 0.0
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"race": "circuit_gp",
+"text": "Win the Docklands Grand Prix",
+"type": "race"
+}])
 briefing = "The club's championship decider at the Docklands Circuit. Win and you're one of us."
 success_text = "Welcome to the club, properly."
 repeatable = false

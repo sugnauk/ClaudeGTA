@@ -6,7 +6,7 @@ extends Node
 
 signal event_started(kind: String, pos: Vector3)
 
-const KINDS := ["mugging", "gang_fight", "police_chase", "crash", "race_challenge", "armoured_van", "pub_brawl", "busker", "tipoff"]
+const KINDS := ["mugging", "gang_fight", "police_chase", "crash", "race_challenge", "armoured_van", "pub_brawl", "busker", "tipoff", "rare_vehicle", "road_closure", "football_crowd"]
 
 var current := {}
 var _t := 60.0
@@ -149,6 +149,69 @@ func trigger(kind: String) -> void:
 				current.nodes = [tv]
 				UIManager.add_blip("event", tv, "car", Color(1, 0.6, 0.1), 240.0)
 				Game.toast("Tip-off: a %s on the chop shop's wanted list is parked nearby." % tv.data.display_name, "phone")
+		"rare_vehicle":
+			var best: VehicleData = null
+			for d in VehicleManager.db.values():
+				if d.category in ["police", "emergency", "bus"]:
+					continue
+				if best == null or d.rarity + rng.randf() * 0.25 > best.rarity:
+					best = d
+			if best:
+				var rv2 := VehicleManager.spawn_vehicle(best, Transform3D(Basis(Vector3.UP, rng.randf() * TAU), _point(120, 240) + Vector3.UP * 0.3), {"locked": true, "parked": true})
+				if rv2:
+					current.nodes = [rv2]
+					UIManager.add_blip("event", rv2, "car", Color(1, 0.85, 0.2), 240.0)
+					Game.toast("Rare sighting: a %s has been left parked nearby. Collectors pay big." % best.display_name, "event")
+		"road_closure":
+			var props := Node3D.new()
+			props.position = p
+			props.rotation.y = rng.randf() * TAU
+			Game.world_root.add_child(props)
+			for i in 5:
+				var b := StaticBody3D.new()
+				b.collision_layer = CityPhysics.L_WORLD
+				b.position = Vector3(-4.0 + i * 2.0, 0.5, 0)
+				var mi := MeshInstance3D.new()
+				var bm := BoxMesh.new()
+				bm.size = Vector3(1.8, 1.0, 0.3)
+				var mat := StandardMaterial3D.new()
+				mat.albedo_color = Color(0.9, 0.1, 0.1) if i % 2 == 0 else Color(0.95, 0.95, 0.95)
+				mat.emission_enabled = true
+				mat.emission = mat.albedo_color * 0.25
+				bm.material = mat
+				mi.mesh = bm
+				b.add_child(mi)
+				var cs := CollisionShape3D.new()
+				var sh := BoxShape3D.new()
+				sh.size = bm.size
+				cs.shape = sh
+				b.add_child(cs)
+				props.add_child(b)
+			current["props"] = props
+			var pv := VehicleManager.spawn_vehicle("police_van", Transform3D(Basis(Vector3.UP, props.rotation.y), p + props.basis.z * 5.0 + Vector3.UP * 0.4), {"locked": true, "parked": true})
+			if pv:
+				pv.siren_on = true
+				current.nodes.append(pv)
+			var cop2 := PedestrianManager.spawn_npc(p + props.basis.z * 2.0, "police")
+			cop2.static_npc = true
+			PedestrianManager.register(cop2)
+			current.nodes.append(cop2)
+			Game.toast("Road closed ahead — police incident. Find another way round.", "event")
+		"football_crowd":
+			var stadium := Vector3.ZERO
+			for z in Game.city.zones:
+				if z.id == "stadium":
+					stadium = Vector3(z.rect.get_center().x, 0.12, z.rect.get_center().y)
+			for i in 12:
+				var kit := CharacterModel.random_appearance(rng)
+				kit.top = CharacterModel.TOPS.find("tshirt")
+				kit.top_col = 3 if i % 3 else 1   # club red / away white
+				var fan := PedestrianManager.spawn_npc(p + Vector3(rng.randf_range(-5, 5), 0, rng.randf_range(-5, 5)), "civilian", kit)
+				PedestrianManager.register(fan)
+				fan.go_to(stadium if stadium != Vector3.ZERO else p + Vector3(200, 0, 0))
+				current.nodes.append(fan)
+			Game.say("Fans", "Come on you Reds! Here we go, here we go, here we go!", 1.0)
+			Game.toast("Match day — football crowds are heading for the ground.", "event")
 	event_started.emit(kind, current.get("pos", p))
 
 func _update(delta: float) -> void:
@@ -186,6 +249,9 @@ func _cleanup() -> void:
 				VehicleManager.despawn(n)
 			else:
 				n.queue_free()
+	var props = current.get("props")
+	if props and is_instance_valid(props):
+		props.queue_free()
 	InteractionManager.remove_point("event_race")
 	InteractionManager.remove_point("event_busker")
 	UIManager.remove_blip("event")

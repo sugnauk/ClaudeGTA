@@ -15,6 +15,26 @@ rep_reward = 40
 police_chance = 1.0
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"site": "jewellers",
+"text": "Go to Hatton Gems",
+"type": "goto_site"
+}, {
+"count": 3,
+"site": "jewellers",
+"text": "Smash the display cases (attack them)",
+"type": "smash_cases"
+}, {
+"text": "Escape the police",
+"type": "lose_wanted"
+}, {
+"site": "gang_consortium",
+"text": "Deliver the diamonds to Consortium House",
+"type": "goto_site"
+}, {
+"item": "jewels",
+"type": "take_item"
+}])
 briefing = "The Consortium wants the stones from Hatton Gems. Smash the cases, grab the diamonds, get clean."
 success_text = "Exquisite. Sir Julian sends his regards."
 repeatable = false

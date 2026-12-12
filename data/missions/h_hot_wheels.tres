@@ -14,6 +14,15 @@ rep_reward = 20
 police_chance = 0.4
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"model": "golfer_gti",
+"text": "Steal a Volksborg Golfer GTI (they're common in South London)",
+"type": "steal_model"
+}, {
+"site": "chop_shop",
+"text": "Bring it to Arch 42 Salvage",
+"type": "deliver_vehicle"
+}])
 briefing = "Clutch wants a Golfer GTI for a client. Find one, nick it, bring it to Arch 42."
 success_text = "Clean motor. You've got hands, mate."
 repeatable = false

@@ -14,6 +14,19 @@ rep_reward = 20
 police_chance = 0.1
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"site": "gang_night",
+"text": "Pick up the DJ at the Velvet Lounge",
+"type": "goto_site"
+}, {
+"text": "Get the DJ in a car",
+"type": "passenger"
+}, {
+"ambush": true,
+"site": "nightclub",
+"text": "Drive to FABRIK",
+"type": "goto_site"
+}])
 briefing = "A DJ needs a lift to FABRIK and some rival promoters want him to miss his set."
 success_text = "He made his set. Sasha owes you one."
 repeatable = false

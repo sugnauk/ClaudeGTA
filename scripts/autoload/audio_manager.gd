@@ -170,9 +170,12 @@ func _update_radio(force: bool = false) -> void:
 		radio.stop()
 
 # ---------------------------------------------------------------- TTS
+var _voice_tried := false
+
 func _pick_voice() -> void:
-	if not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
+	if _voice_tried or not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
 		return
+	_voice_tried = true
 	var voices: Array[Dictionary] = DisplayServer.tts_get_voices()
 	var fallback := ""
 	for v in voices:
@@ -190,6 +193,8 @@ func speak(text: String, pitch: float = 1.0) -> void:
 	if not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH):
 		return
 	if _voice_id == "":
+		if OS.has_feature("web"):
+			_voice_tried = false   # browsers load voices asynchronously
 		_pick_voice()
 		if _voice_id == "":
 			return

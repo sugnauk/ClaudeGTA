@@ -15,6 +15,25 @@ rep_reward = 60
 police_chance = 1.0
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"site": "bank",
+"text": "Enter Sterling & Crowe Bank",
+"type": "goto_site"
+}, {
+"point": "vault",
+"seconds": 40,
+"site": "bank",
+"text": "Crack the vault (stay close)",
+"type": "hold_site",
+"wanted": 4
+}, {
+"text": "Escape — lose the police",
+"type": "lose_wanted"
+}, {
+"site": "warehouse_east",
+"text": "Lie low at Unit 7",
+"type": "goto_site"
+}])
 briefing = "The big one. Hit Sterling & Crowe's vault. You'll need a fast car and nerves of steel."
 success_text = "You're in the papers tomorrow. Anonymously, of course."
 repeatable = false

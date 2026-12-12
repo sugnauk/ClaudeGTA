@@ -28,7 +28,8 @@ func setup(w) -> void:
 			if not lamp_grid.has(k): lamp_grid[k] = []
 			lamp_grid[k].append(p.p)
 	for l in lamp_lights:
-		l.queue_free()
+		if is_instance_valid(l):
+			l.queue_free()
 	lamp_lights.clear()
 	for i in 6:
 		var l := OmniLight3D.new()
@@ -137,3 +138,11 @@ func _update_lamps() -> void:
 
 func is_loaded(p: Vector3) -> bool:
 	return loaded.has(CityLayout.chunk_of(p))
+
+## Dev tool: regenerate the voxel blocks around a point.
+func rebuild_near(p: Vector3) -> void:
+	var cc := CityLayout.chunk_of(p)
+	for ch in loaded.keys():
+		if absi(ch.x - cc.x) <= 1 and absi(ch.y - cc.y) <= 1:
+			_unload_chunk(ch)
+	update_streaming(true)

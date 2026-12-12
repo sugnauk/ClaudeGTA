@@ -12,6 +12,17 @@ rep_reward = 15
 police_chance = 0.0
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"item": "package",
+"type": "give_item"
+}, {
+"site": "pub_south",
+"text": "Deliver the package to the Crown & Anchor",
+"type": "goto_site"
+}, {
+"item": "package",
+"type": "take_item"
+}])
 briefing = "Big D wants to see if you can be trusted. Drop a package at the pub, no detours."
 success_text = "Nice one. There's more where that came from."
 repeatable = false

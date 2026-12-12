@@ -23,6 +23,7 @@ var hostile := false
 var _edge := -1
 var _dir := 1
 var _t := 0.0
+var _leaving := 0.0   # >0: walking into a building, freed when it reaches 0
 var _side := 1.0
 var _think := 0.0
 var _rag_t := 0.0
@@ -54,6 +55,7 @@ func setup(r: String, app: Dictionary = {}) -> void:
 	add_child(model)
 	model.setup(app if not app.is_empty() else CharacterModel.random_appearance(Game.rng, r))
 	speed = Game.rng.randf_range(1.1, 1.6)
+	model.anim["umbrella_ok"] = r == "civilian" and Game.rng.randf() < 0.6
 	_side = 1.0 if Game.rng.randf() < 0.5 else -1.0
 	match role:
 		"police":
@@ -91,8 +93,16 @@ func take_damage(dmg: float, source = null, impulse: Vector3 = Vector3.ZERO, kin
 		return
 	if impulse.length() > 6.0 or (kind == "melee" and dmg > 14.0):
 		_ragdoll(impulse, 2.0)
-	# reactions
+	# reactions — morale: badly hurt hired muscle may break and run or give up (non-lethal resolution)
 	if source and source is Node3D:
+		if role in ["goon", "gang", "guard"] and health < 35.0 and Game.rng.randf() < 0.55:
+			if Game.rng.randf() < 0.5:
+				flee_from(source)
+			else:
+				target = null
+				state = "cower"
+				Game.say(role.capitalize(), ["Alright, alright! I'm done!", "Leave it, mate, I give up!", "Enough! You win!"][Game.rng.randi() % 3], 0.9)
+			return
 		if role in ["police", "armed_police", "guard", "goon", "gang", "prison_guard"] or (role == "civilian" and Game.rng.randf() < 0.15):
 			attack(source)
 		else:
@@ -185,6 +195,11 @@ func set_wander(edge: int, t: float) -> void:
 	state = "wander"
 
 func _physics_process(delta: float) -> void:
+	if _leaving > 0.0:
+		_leaving -= delta
+		if _leaving <= 0.0 and state == "goto":
+			queue_free()
+			return
 	if state == "dead":
 		dead_t += delta
 		return
@@ -217,7 +232,8 @@ func _physics_process(delta: float) -> void:
 				if Game.rng.randf() < 0.3:
 					model.anim.hands_up = false
 					state = "idle"
-					CrimeManager.report("robbery", global_position, Game.player, self, 0.5)
+					if role in ["shopkeeper", "teller", "barkeep"]:
+						CrimeManager.report("robbery", global_position, Game.player, self, 0.5)
 		"wander":
 			_wander(delta)
 		"flee":
@@ -315,6 +331,26 @@ func _wander(delta: float) -> void:
 	var L: float = e.len
 	_t += _dir * speed * delta / maxf(L, 1.0)
 	if _t > 1.0 or _t < 0.0:
+		# street life at the corner: cross the road, or pop into a shop/home
+		if role == "civilian" and not static_npc and e.kind != "bridge":
+			var d2 := (b - a).normalized() * _dir
+			var side := Vector2(d2.y, -d2.x)
+			var here := (b if _t > 1.0 else a) - d2 * 6.0
+			var off2: float = e.w * 0.5 + CityLayout.PAVE * 0.5
+			var roll := Game.rng.randf()
+			if roll < 0.12:
+				_t = clampf(_t, 0.0, 1.0) - 6.0 / maxf(L, 1.0) * _dir
+				var far := here - side * off2
+				go_to(Vector3(far.x, 0.12, far.y), func():
+					_dir = -_dir
+					state = "wander")
+				speed = 1.8
+				return
+			elif roll < 0.17 and TimeManager.hour() >= 7 and TimeManager.hour() < 22 and Game.flat_dist(global_position, Game.player_pos()) > 12.0:
+				var door: Vector2 = a.lerp(b, clampf(_t, 0.0, 1.0)) - d2 * 8.0 + side * (e.w * 0.5 + CityLayout.PAVE + 2.0)
+				go_to(Vector3(door.x, 0.12, door.y))
+				_leaving = 5.0
+				return
 		var node: int = e.b if _t > 1.0 else e.a
 		var opts: Array = city.node_edges[node]
 		var nxt: int = opts[Game.rng.randi() % opts.size()]

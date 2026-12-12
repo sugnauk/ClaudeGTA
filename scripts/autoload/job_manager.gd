@@ -8,7 +8,7 @@ signal job_changed(text: String)
 
 const JOBS := {
 	"taxi": {"name": "Black Cab Driver", "depot": "taxi_rank", "vehicle": "black_cab", "pay": 60, "desc": "Pick up fares and drive them across London. Fast and smooth earns tips."},
-	"chauffeur": {"name": "Chauffeur", "depot": "taxi_rank", "vehicle": "jagwire_xe", "pay": 140, "desc": "Drive VIPs in style. Don't scratch the car.", "min_stage": 2},
+	"chauffeur": {"name": "Chauffeur", "depot": "taxi_rank", "vehicle": "jagwire_xe", "pay": 140, "desc": "Drive VIPs in style. Don't scratch the car.", "min_stage": 1},
 	"bus": {"name": "Bus Driver", "depot": "bus_depot", "vehicle": "routeliner", "pay": 35, "desc": "Drive the route and stop at each bus stop."},
 	"parcel": {"name": "Parcel Courier", "depot": "parcel_depot", "vehicle": "transporter", "pay": 45, "desc": "Deliver parcels to doorsteps around the area."},
 	"cargo": {"name": "HGV Haulage", "depot": "haulage_yard", "vehicle": "haulier", "pay": 220, "desc": "Haul containers between the port and warehouses."},

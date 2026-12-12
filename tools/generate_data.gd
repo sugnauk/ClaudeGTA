@@ -184,7 +184,10 @@ func _tmpl(id: String, nm: String, kind: String, faction: String, legal: bool, m
 	t.id = id; t.display_name = nm; t.kind = kind; t.faction = faction; t.legal = legal; t.min_rep = min_rep
 	t.difficulty = diff; t.base_reward = reward; t.rep_reward = rep; t.time_limit = tlimit; t.police_chance = police
 	for k in extra.keys():
-		t.set(k, extra[k])
+		if k == "steps":
+			t.steps.assign(extra[k])
+		else:
+			t.set(k, extra[k])
 	return t
 
 func _missions() -> void:

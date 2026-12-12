@@ -116,6 +116,19 @@ func _physics_process(delta: float) -> void:
 					var n := spawn_npc(Vector3(pt.x, 0.12, pt.y), "civilian")
 					n.set_wander(rp.edge, rp.t)
 					ambient.append(n)
+					# some step out of a building onto the pavement instead of appearing on it
+					if rng.randf() < 0.25 and e.kind != "bridge":
+						var dir2: Vector2 = (city.nodes[e.b] - city.nodes[e.a]).normalized() * n._dir
+						var side := Vector2(dir2.y, -dir2.x)
+						var door: Vector2 = pt + side * (e.w * 0.5 + CityLayout.PAVE + 1.5)
+						n.global_position = Vector3(door.x, 0.12, door.y)
+						var pave: Vector2 = pt + side * (e.w * 0.5 + CityLayout.PAVE * 0.5)
+						var edge_i: int = rp.edge
+						var et: float = rp.t
+						var wdir: int = n._dir
+						n.go_to(Vector3(pave.x, 0.12, pave.y), func():
+							n.set_wander(edge_i, et)
+							n._dir = wdir)
 	# vehicle-pedestrian hits (vehicles don't physically collide with characters)
 	_hit_t -= delta
 	if _hit_t <= 0.0:

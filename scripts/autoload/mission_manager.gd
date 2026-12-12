@@ -659,8 +659,13 @@ func _guide_event(ev: String) -> void:
 		return
 	if ev == "picked_lock" or ev == "vehicle_stolen":
 		ev = "stole_car"
-	if guide_stage < GUIDE.size() and GUIDE[guide_stage].event == ev:
-		guide_stage += 1
+	var hit := -1
+	for i in range(guide_stage, GUIDE.size()):
+		if GUIDE[i].event == ev:
+			hit = i
+			break
+	if hit >= 0:
+		guide_stage = hit + 1
 		AudioManager.play("phone_notify", 0.6)
 		if guide_stage == 2:
 			UIManager.add_blip("guide", _site_pos("chop_shop"), "chop", Color(1, 0.6, 0.1), 0.0)

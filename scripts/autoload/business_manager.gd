@@ -26,8 +26,8 @@ func buy(id: String) -> bool:
 	var b: BusinessData = db.get(id)
 	if b == null or owns(id):
 		return false
-	if ReputationManager.stage() < 3:
-		Game.toast("You need to be 'Respected' to buy a business.", "error")
+	if ReputationManager.stage() < 2:
+		Game.toast("You need to be 'Established Operator' to buy a business.", "error")
 		return false
 	if not EconomyManager.spend(b.price, "Bought " + b.display_name):
 		return false

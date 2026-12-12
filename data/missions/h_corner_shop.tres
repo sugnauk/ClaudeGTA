@@ -15,6 +15,18 @@ rep_reward = 25
 police_chance = 1.0
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"site": "shop_south",
+"text": "Rob the Locali Express (aim a weapon at the shopkeeper)",
+"type": "rob_site"
+}, {
+"text": "Lose the police",
+"type": "lose_wanted"
+}, {
+"site": "gang_borough",
+"text": "Bring the cash to the gym",
+"type": "goto_site"
+}])
 briefing = "The Locali on the High Street isn't paying protection. Rob it and lose the police."
 success_text = "Message received. Keep half."
 repeatable = false

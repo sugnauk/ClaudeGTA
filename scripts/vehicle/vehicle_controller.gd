@@ -481,6 +481,7 @@ func apply_damage(dmg: float, local_pos: Vector3 = Vector3.ZERO, severity: float
 	if display:
 		return
 	var was := health
+	dmg *= 1.0 - 0.18 * int(mods.get("armour", 0))   # armour plating mod: up to 54% less damage
 	health = maxf(0.0, health - dmg)
 	if local_pos != Vector3.ZERO:
 		deform(local_pos, clampf(severity * 0.06, 0.02, 0.22))

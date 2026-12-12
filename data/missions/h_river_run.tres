@@ -16,6 +16,23 @@ police_chance = 0.5
 vehicle_requirement = "van"
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"site": "gang_docklands",
+"text": "Collect the van at Collective Freight",
+"type": "goto_site"
+}, {
+"cargo": true,
+"model": "transporter",
+"site": "gang_docklands",
+"type": "spawn_vehicle"
+}, {
+"text": "Get in the van",
+"type": "enter_mission_vehicle"
+}, {
+"site": "warehouse_east",
+"text": "Drive the van to Unit 7, Hackney Wick",
+"type": "deliver_vehicle"
+}])
 briefing = "Maggie needs a van of 'imported goods' moved from the Docklands to Hackney Wick before the morning shift."
 success_text = "Not a scratch on it. Maggie's impressed."
 repeatable = false

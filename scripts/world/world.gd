@@ -163,9 +163,9 @@ func _process(delta: float) -> void:
 	var col := day_col.lerp(Color(1.0, 0.62, 0.38), dusk * (1.0 - nf))
 	col = col.lerp(Color(0.55, 0.62, 0.85), nf)
 	sun.light_color = col
-	sun.light_energy = lerpf(1.25 * (1.0 - cloud * 0.55), 0.12, nf) + WeatherManager.flash * 3.0
+	sun.light_energy = lerpf(1.25 * (1.0 - cloud * 0.55), 0.22, nf) + WeatherManager.flash * 3.0
 	sun.shadow_enabled = nf < 0.7 and Game.settings.quality > 0
-	env.ambient_light_energy = lerpf(0.85, 0.35, nf) + WeatherManager.flash
+	env.ambient_light_energy = lerpf(0.85, 0.6, nf) + WeatherManager.flash
 	var top_day := Color(0.33, 0.5, 0.74).lerp(Color(0.52, 0.55, 0.6), cloud)
 	var hor_day := Color(0.7, 0.74, 0.8).lerp(Color(0.66, 0.67, 0.7), cloud)
 	var top_night := Color(0.02, 0.03, 0.07)
@@ -183,3 +183,13 @@ func _process(delta: float) -> void:
 
 func site(id: String) -> SiteNode:
 	return sites.get(id)
+
+func apply_quality() -> void:
+	var q: int = clampi(int(Game.settings.quality), 0, 2)
+	env.glow_enabled = q >= 1
+	sun.directional_shadow_max_distance = [40.0, 80.0, 140.0][q]
+	get_viewport().scaling_3d_scale = [0.7, 0.9, 1.0][q]
+	if q == 0:
+		get_viewport().msaa_3d = Viewport.MSAA_DISABLED
+	else:
+		get_viewport().msaa_3d = Viewport.MSAA_2X if q == 1 else Viewport.MSAA_4X

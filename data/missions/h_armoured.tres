@@ -15,6 +15,24 @@ rep_reward = 30
 police_chance = 0.9
 required_items = PackedStringArray()
 handcrafted = true
+steps = Array[Dictionary]([{
+"armoured": true,
+"model": "sprinto",
+"text": "Find and disable the armoured van",
+"type": "pursue_target"
+}, {
+"count": 2,
+"item": "cash_bag",
+"text": "Grab the cash bags",
+"type": "collect_drop"
+}, {
+"text": "Lose the police",
+"type": "lose_wanted"
+}, {
+"site": "gang_independent",
+"text": "Bring the cash to Ray",
+"type": "goto_site"
+}])
 briefing = "An armoured van does its rounds through Central. Ram it until it stops, grab the cash bags."
 success_text = "Ray's buying the next round."
 repeatable = false
